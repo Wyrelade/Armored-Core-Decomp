@@ -51,7 +51,9 @@ typedef struct Sub8007618C {
 } Sub8007618C;
 
 typedef struct Sub80075350 {
-    u8 _pad0[0x14];
+    u8 _pad0[0xC];
+    s32 unkC;
+    u8 _pad10[0x4];
     u16 unk14;
 } Sub80075350;
 
