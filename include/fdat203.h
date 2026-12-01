@@ -2671,6 +2671,87 @@ typedef struct Spad8005C910 {
     CvWord8005C910 unk2C;
 } Spad8005C910;
 
+typedef struct Sub8004EDA8 {
+    u8 _pad0[0xC];
+    u16 unkC[1];
+} Sub8004EDA8;
+
+typedef struct Sub8004F0B8 {
+    s16 unk0;
+    u8 _pad2[0x6];
+} Sub8004F0B8;
+
+typedef struct View8007DB6C {
+    u8 unk0;
+    u8 unk1;
+    u8 unk2;
+    u8 unk3;
+    u8 _pad4[0x2];
+    u16 unk6;
+    u16 unk8;
+    s16 unkA;
+    s16 unkC;
+    s16 unkE;
+    s16 unk10;
+    Sub8004DE88 unk12;
+    u8 _pad1A[0x2];
+    Sub8004EDA8 *unk1C;
+    Sub8004F0B8 unk20;
+    Sub8004F0B8 unk28;
+    Sub8004F0B8 unk30;
+    Sub8004F0B8 unk38;
+    Sub8004F0B8 unk40;
+    Sub8004F0B8 unk48;
+} View8007DB6C;
+
+typedef struct Obj80073138 {
+    s32 unk0;
+    u8 _pad4[0x4];
+    Sub8004DE88 unk8;
+    Sub8004DE88 unk10;
+    s16 unk18;
+    s16 unk1A;
+    s16 unk1C;
+    u8 _pad1E[0xA];
+    u16 unk28;
+    u16 unk2A;
+    s16 unk2C;
+    s16 unk2E;
+    s16 unk30;
+    u8 _pad32[0x4];
+    u16 unk36;
+    u8 _pad38[0x4];
+    u8 unk3C;
+    u8 unk3D;
+    u8 _pad3E[0x1];
+    u8 unk3F;
+    u8 _pad40[0x1];
+    u8 unk41;
+    u8 _pad42[0x6];
+    struct Obj80073138 *unk48;
+    u8 _pad4C[0x4];
+    void (*unk50)(struct Obj80073138 *, u8);
+    void (*unk54)(struct Obj80073138 *, s32, s32);
+    void (*unk58)();
+    void (*unk5C)();
+    s32 unk60;
+    View8007DB6C unk64;
+    u8 _padB4[0x18];
+    s16 unkCC;
+    s16 unkCE;
+    s16 unkD0;
+    s16 unkD2;
+    u8 _padD4[0x34];
+    s16 unk108;
+    s16 unk10A;
+    s16 unk10C;
+    s16 unk10E;
+    u8 _pad110[0x38];
+    u16 unk148;
+    u8 _pad14A[0x12];
+    s32 unk15C;
+} Obj80073138;
+
 /* @externs */
 extern u8 D_800895C8;
 s32 func_800309A8(s32 arg0, s32 arg1, void (*arg2)(void));
@@ -2891,7 +2972,7 @@ void func_80077798(Obj800732FC *arg0, s32 arg1);
 void func_80078258(Obj800732FC *arg0, s32 arg1, s32 arg2);
 void func_800760AC(Obj800732FC *arg0, s32 arg1, s32 arg2, s32 arg3, Sub8004DE88 *arg4, void (*arg5)());
 void func_80079C94();
-void func_8007DB6C();
+void func_8007DB6C(Obj80073138 *arg0, s32 arg1);
 void func_8007F414();
 void func_8007F938();
 void func_80084040(Obj80085394 *arg0);
@@ -3128,5 +3209,13 @@ u16 *func_80053450(u16 *arg0, Elem80054008 *arg1, s32 arg2, s32 arg3, s32 arg4);
 void func_800539A8(u16 *arg0, Elem80054008 *arg1, s32 arg2, s32 arg3);
 void RotMatrix(s16 *arg0, s16 (*arg1)[3]);
 void func_80054008(Elem80054008 *arg0, s32 arg1);
+void func_80014728(s32 arg0, Sub8004DE88 *arg1);
+void func_800752F8(struct Obj800732FC *arg0, s32 arg1, s32 arg2, s32 arg3);
+void func_80075EF0(Obj80073138 *arg0, s32 arg1, s32 arg2, s16 *arg3, void (*arg4)());
+void func_80078D08(Obj80073138 *arg0, s32 arg1, void (*arg2)());
+void func_8007A4F8(struct Obj800732FC *arg0, s32 arg1, s32 arg2);
+s32 func_8007DA1C(Obj80073138 *arg0);
+void func_80078344();
+void func_800789D8();
 
 #endif /* FDAT203_H */

@@ -7449,7 +7449,651 @@ INCLUDE_ASM("asm/USA/fdat203/nonmatchings/fdat203", func_8007D704);
 
 INCLUDE_ASM("asm/USA/fdat203/nonmatchings/fdat203", func_8007DA1C);
 
-INCLUDE_ASM("asm/USA/fdat203/nonmatchings/fdat203", func_8007DB6C);
+void func_8007DB6C(Obj80073138 *arg0, s32 arg1) {
+    Sub8004DE88 pos;
+    s32 *flag;
+    s32 state;
+    s32 ret;
+    s32 x;
+    s32 z;
+    s32 dir;
+
+    state = arg1;
+    if (arg0->unk36 & 0x10) {
+        state = arg0->unk3C;
+    }
+    if (arg0->unk64.unk0 == 0x16) {
+        if (func_8004ECEC((Sub8007618C_fdat202 *)&arg0->unk64) != 0) {
+            func_8004E0A4((Obj8004DE88 *)&arg0->unk64, (Sub8004DE88 *)&arg0->unkCC);
+            arg0->unkCC <<= 6;
+            arg0->unkCE <<= 6;
+            arg0->unkD0 <<= 6;
+            goto turn;
+        }
+    } else if (arg0->unk3D != 0xC0 && state != 0x60 && state != 0x61) {
+        if (arg0->unk41 != 0x40 || arg0->unk3D != 0xB0) {
+            if (arg0->unk2C - arg0->unk8.unk2 < 0x32) {
+                goto check;
+            }
+            pos.unk0 = arg0->unk8.unk0;
+            pos.unk2 = arg0->unk8.unk2 + 0x32;
+            pos.unk4 = arg0->unk8.unk4;
+            flag = &D_8019D840;
+            *flag = 1;
+            ret = func_80073CD0(arg0, &pos);
+            *flag = 0;
+            if (ret != 0) {
+                goto check;
+            }
+            state = 0x4B;
+            arg0->unkCE = 0x100;
+            arg0->unkD0 = 0;
+            arg0->unkCC = 0;
+            arg0->unk3C = 0x4B;
+            arg0->unk41 = 0x4B;
+            arg0->unk36 &= ~0x10;
+        }
+        arg0->unk15C = 0;
+        arg0->unk148 = 0;
+        D_80039D18->unk20 &= ~2;
+        switch (arg0->unk64.unk0) {
+        case 1:
+        case 2:
+        case 0x30:
+            func_8007A448(arg0, 0x1A);
+            return;
+        case 3:
+        case 4:
+        case 0x34:
+            func_8007A448(arg0, 0x20);
+            return;
+        case 5:
+        case 6:
+        case 0x35:
+            func_8007A448(arg0, 0x21);
+            return;
+        case 14:
+        case 15:
+        case 0x31:
+            func_8007A448(arg0, 0x1B);
+            return;
+        case 16:
+        case 17:
+        case 0x36:
+            func_8007A448(arg0, 0x22);
+            return;
+        case 18:
+        case 19:
+        case 0x37:
+            func_8007A448(arg0, 0x23);
+            return;
+        case 8:
+        case 9:
+        case 0x32:
+            func_8007A448(arg0, 0x1C);
+            return;
+        case 11:
+        case 12:
+        case 0x33:
+            func_8007A448(arg0, 0x1D);
+            return;
+        case 21:
+            *(Sub8004DE88 *)&arg0->unkCC = D_80039C78;
+            if (arg0->unk3D == 2) {
+                func_80076338(arg0, 0x1E, 1, 0x200, &arg0->unkCC, func_8007A09C);
+                arg0->unk41 = arg0->unk3C = 0x49;
+            } else {
+                func_80076338(arg0, 0x1F, 1, 0x200, &arg0->unkCC, func_8007A09C);
+                arg0->unk41 = arg0->unk3C = 0x4A;
+            }
+            return;
+        case 0x2D:
+        case 0x2E:
+            arg0->unk36 &= ~0x10;
+            func_8007A448(arg0, 0x18);
+            return;
+        }
+    check:
+        if (D_80039D18->unk8 & D_80039D18->unk29A) {
+            if (arg0->unk3D != 0xB0 && D_80039D18->unk210 != 0 && !(*(s32 *)&D_80039D18->unk20 & 3)) {
+                D_80039D18->unk12 = 5;
+                switch (arg0->unk64.unk0) {
+                case 1:
+                case 2:
+                    func_8007A4F8(arg0, 0x30, 0x30);
+                    return;
+                case 3:
+                case 4:
+                    func_8007A4F8(arg0, 0x34, 0x31);
+                    return;
+                case 5:
+                case 6:
+                    func_8007A4F8(arg0, 0x35, 0x32);
+                    return;
+                case 14:
+                case 15:
+                    func_8007A4F8(arg0, 0x31, 0x35);
+                    return;
+                case 16:
+                case 17:
+                    func_8007A4F8(arg0, 0x36, 0x36);
+                    return;
+                case 18:
+                case 19:
+                    func_8007A4F8(arg0, 0x37, 0x37);
+                    return;
+                case 8:
+                case 9:
+                    func_8007A4F8(arg0, 0x32, 0x33);
+                    return;
+                case 11:
+                case 12:
+                    func_8007A4F8(arg0, 0x33, 0x34);
+                    return;
+                }
+            }
+        }
+    }
+    switch (state) {
+    case 1:
+        switch (arg0->unk64.unk0) {
+        case 2: case 4: case 6: case 9: case 12: case 15: case 17: case 19:
+            func_80075460(arg0, 2, 1, 1, 0, 0, (s32)func_8007843C);
+            arg0->unk64.unkE = 0x200;
+            break;
+        case 1:
+            if (func_8004ECEC((Sub8007618C_fdat202 *)&arg0->unk64) != 0) {
+                func_80075460(arg0, 2, 1, 0, 2, (s32)D_80039D18->unk4C, (s32)func_8007843C);
+            } else {
+                func_80075460(arg0, 1, 1, 0, 0, 0, (s32)func_8007843C);
+            }
+            break;
+        case 3: case 5:
+            func_80075460(arg0, 1, 1, 1, 0, 0, (s32)func_8007843C);
+            arg0->unk64.unkE = 0x200;
+            break;
+        default:
+            if (func_8007DA1C(arg0) != 0) {
+                func_80075460(arg0, 1, 1, 0, 0, 0, (s32)func_8007843C);
+                arg0->unk64.unkE = 0x200;
+            }
+            break;
+        }
+        break;
+    case 2:
+        switch (arg0->unk64.unk0) {
+        case 2: case 4: case 6: case 9: case 12: case 15: case 17: case 19:
+            func_80075460(arg0, 4, 1, 1, 0, 0, (s32)func_8007843C);
+            arg0->unk64.unkE = 0x200;
+            break;
+        case 3:
+            if (func_8004ECEC((Sub8007618C_fdat202 *)&arg0->unk64) != 0) {
+                func_80075460(arg0, 4, 1, 0, 2, (s32)D_80039D18->unk4C, (s32)func_8007843C);
+            } else {
+                func_80075460(arg0, 3, 1, 0, 0, 0, (s32)func_8007843C);
+            }
+            break;
+        case 1: case 5:
+            func_80075460(arg0, 3, 1, 1, 0, 0, (s32)func_8007843C);
+            arg0->unk64.unkE = 0x200;
+            break;
+        default:
+            if (func_8007DA1C(arg0) != 0) {
+                func_80075460(arg0, 3, 1, 0, 0, 0, (s32)func_8007843C);
+                arg0->unk64.unkE = 0x200;
+            }
+            break;
+        }
+        break;
+    case 3:
+        switch (arg0->unk64.unk0) {
+        case 2: case 4: case 6: case 9: case 12: case 15: case 17: case 19:
+            func_80075460(arg0, 6, 1, 1, 0, 0, (s32)func_8007843C);
+            arg0->unk64.unkE = 0x200;
+            break;
+        case 5:
+            if (func_8004ECEC((Sub8007618C_fdat202 *)&arg0->unk64) != 0) {
+                func_80075460(arg0, 6, 1, 0, 2, (s32)D_80039D18->unk4C, (s32)func_8007843C);
+            } else {
+                func_80075460(arg0, 5, 1, 0, 0, 0, (s32)func_8007843C);
+            }
+            break;
+        case 1: case 3:
+            func_80075460(arg0, 5, 1, 1, 0, 0, (s32)func_8007843C);
+            arg0->unk64.unkE = 0x200;
+            break;
+        default:
+            if (func_8007DA1C(arg0) != 0) {
+                func_80075460(arg0, 5, 1, 0, 0, 0, (s32)func_8007843C);
+                arg0->unk64.unkE = 0x200;
+            }
+            break;
+        }
+        break;
+    case 6:
+        switch (arg0->unk64.unk0) {
+        case 2: case 4: case 6: case 9: case 12: case 15: case 17: case 19:
+            func_80075460(arg0, 0xF, 1, 1, 0, 0, (s32)func_8007843C);
+            arg0->unk64.unkE = 0x200;
+            break;
+        case 14:
+            if (func_8004ECEC((Sub8007618C_fdat202 *)&arg0->unk64) != 0) {
+                func_80075460(arg0, 0xF, 1, 0, 2, (s32)D_80039D18->unk4C, (s32)func_8007843C);
+            } else {
+                func_80075460(arg0, 0xE, 1, 0, 0, 0, (s32)func_8007843C);
+            }
+            break;
+        case 16: case 18:
+            func_80075460(arg0, 0xE, 1, 1, 0, 0, (s32)func_8007843C);
+            arg0->unk64.unkE = 0x200;
+            break;
+        default:
+            if (func_8007DA1C(arg0) != 0) {
+                func_80075460(arg0, 0xE, 1, 0, 0, 0, (s32)func_8007843C);
+                arg0->unk64.unkE = 0x200;
+            }
+            break;
+        }
+        break;
+    case 7:
+        switch (arg0->unk64.unk0) {
+        case 2: case 4: case 6: case 9: case 12: case 15: case 17: case 19:
+            func_80075460(arg0, 0x11, 1, 1, 0, 0, (s32)func_8007843C);
+            arg0->unk64.unkE = 0x200;
+            break;
+        case 16:
+            if (func_8004ECEC((Sub8007618C_fdat202 *)&arg0->unk64) != 0) {
+                func_80075460(arg0, 0x11, 1, 0, 2, (s32)D_80039D18->unk4C, (s32)func_8007843C);
+            } else {
+                func_80075460(arg0, 0x10, 1, 0, 0, 0, (s32)func_8007843C);
+            }
+            break;
+        case 14: case 18:
+            func_80075460(arg0, 0x10, 1, 1, 0, 0, (s32)func_8007843C);
+            arg0->unk64.unkE = 0x200;
+            break;
+        default:
+            if (func_8007DA1C(arg0) != 0) {
+                func_80075460(arg0, 0x10, 1, 0, 0, 0, (s32)func_8007843C);
+                arg0->unk64.unkE = 0x200;
+            }
+            break;
+        }
+        break;
+    case 8:
+        switch (arg0->unk64.unk0) {
+        case 2: case 4: case 6: case 9: case 12: case 15: case 17: case 19:
+            func_80075460(arg0, 0x13, 1, 1, 0, 0, (s32)func_8007843C);
+            arg0->unk64.unkE = 0x200;
+            break;
+        case 18:
+            if (func_8004ECEC((Sub8007618C_fdat202 *)&arg0->unk64) != 0) {
+                func_80075460(arg0, 0x13, 1, 0, 2, (s32)D_80039D18->unk4C, (s32)func_8007843C);
+            } else {
+                func_80075460(arg0, 0x12, 1, 0, 0, 0, (s32)func_8007843C);
+            }
+            break;
+        case 14: case 16:
+            func_80075460(arg0, 0x12, 1, 1, 0, 0, (s32)func_8007843C);
+            arg0->unk64.unkE = 0x200;
+            break;
+        default:
+            if (func_8007DA1C(arg0) != 0) {
+                func_80075460(arg0, 0x12, 1, 0, 0, 0, (s32)func_8007843C);
+                arg0->unk64.unkE = 0x200;
+            }
+            break;
+        }
+        break;
+    case 4:
+        switch (arg0->unk64.unk0) {
+        case 2: case 4: case 6: case 9: case 12: case 15: case 17: case 19:
+            func_80075460(arg0, 9, 1, 1, 0, 0, (s32)func_8007843C);
+            arg0->unk64.unkE = 0x200;
+            break;
+        case 8:
+            if (func_8004ECEC((Sub8007618C_fdat202 *)&arg0->unk64) != 0) {
+                func_80075460(arg0, 9, 1, 0, 2, (s32)D_80039D18->unk4C, (s32)func_8007843C);
+            } else {
+                func_80075460(arg0, 8, 1, 0, 0, 0, (s32)func_8007843C);
+            }
+            break;
+        default:
+            if (func_8007DA1C(arg0) != 0) {
+                func_80075460(arg0, 8, 1, 0, 0, 0, (s32)func_8007843C);
+                arg0->unk64.unkE = 0x200;
+            }
+            break;
+        }
+        break;
+    case 5:
+        switch (arg0->unk64.unk0) {
+        case 2: case 4: case 6: case 9: case 12: case 15: case 17: case 19:
+            func_80075460(arg0, 0xC, 1, 1, 0, 0, (s32)func_8007843C);
+            arg0->unk64.unkE = 0x200;
+            break;
+        case 11:
+            if (func_8004ECEC((Sub8007618C_fdat202 *)&arg0->unk64) != 0) {
+                func_80075460(arg0, 0xC, 1, 0, 2, (s32)D_80039D18->unk4C, (s32)func_8007843C);
+            } else {
+                func_80075460(arg0, 0xB, 1, 0, 0, 0, (s32)func_8007843C);
+            }
+            break;
+        default:
+            if (func_8007DA1C(arg0) != 0) {
+                func_80075460(arg0, 0xB, 1, 0, 0, 0, (s32)func_8007843C);
+                arg0->unk64.unkE = 0x200;
+            }
+            break;
+        }
+        break;
+    case 0:
+        if (func_8007DA1C(arg0) != 0) {
+            func_800752F8(arg0, 0, 1, (s32)func_80078344);
+            arg0->unk64.unkE = 0x200;
+        }
+        break;
+    case 9:
+        if (arg0->unk3D != 3) {
+            if (arg0->unk64.unk0 == 0x15) {
+                func_800752C8((Obj8007618C_fdat202 *)arg0, 2, (s32)func_8007888C);
+                arg0->unk64.unkC = 1;
+                arg0->unk64.unk2 = 1;
+                break;
+            }
+            if (func_8007DA1C(arg0) == 0) {
+                break;
+            }
+        }
+        func_800753D8(arg0, 0x15, 1, 2, D_80039D18->unk214, D_80039D18->unk216, (s32)func_8007888C);
+        break;
+    case 10:
+        if (arg0->unk3D != 2) {
+            if (arg0->unk64.unk0 == 0x15) {
+                func_800752C8((Obj8007618C_fdat202 *)arg0, 3, (s32)func_800789A4);
+                arg0->unk64.unkC = 1;
+                arg0->unk64.unk2 = 1;
+                break;
+            }
+            if (func_8007DA1C(arg0) == 0) {
+                break;
+            }
+        }
+        func_800753D8(arg0, 0x15, 1, 3, -D_80039D18->unk214, -D_80039D18->unk216, (s32)func_800789A4);
+        break;
+    case 0x40:
+        if (arg0->unk3D != 0xC0) {
+            if (func_8007DA1C(arg0) == 0) {
+                break;
+            }
+            if (arg0->unk64.unk0 == 0x38) {
+                func_80075804(arg0, 0x16, 1, 0xFF, (s32)&D_80039D18->unk4C->unkC, (s32)func_8007843C);
+                arg0->unk64.unkE = 0x400;
+            } else {
+                func_80075804(arg0, 0x16, 1, 0xFF, (s32)&D_80039D18->unk4C->unkC, (s32)func_8007843C);
+            }
+            break;
+        }
+    turn:
+        func_80076338(arg0, 0x19, 1, 0x200, &arg0->unkCC, func_8007A09C);
+        break;
+    case 0x41:
+        func_80076338(arg0, 0x1A, 1, 0x200, &arg0->unkCC, func_8007A09C);
+        break;
+    case 0x42:
+        func_80076338(arg0, 0x20, 1, 0x200, &arg0->unkCC, func_8007A09C);
+        break;
+    case 0x43:
+        func_80076338(arg0, 0x21, 1, 0x200, &arg0->unkCC, func_8007A09C);
+        break;
+    case 0x44:
+        func_80076338(arg0, 0x1B, 1, 0x200, &arg0->unkCC, func_8007A09C);
+        break;
+    case 0x45:
+        func_80076338(arg0, 0x22, 1, 0x200, &arg0->unkCC, func_8007A09C);
+        break;
+    case 0x46:
+        func_80076338(arg0, 0x23, 1, 0x200, &arg0->unkCC, func_8007A09C);
+        break;
+    case 0x47:
+        func_80076338(arg0, 0x1C, 1, 0x200, &arg0->unkCC, func_8007A09C);
+        break;
+    case 0x48:
+        func_80076338(arg0, 0x1D, 1, 0x200, &arg0->unkCC, func_8007A09C);
+        break;
+    case 0x49:
+        func_80076338(arg0, 0x1E, 1, 0x200, &arg0->unkCC, func_8007A09C);
+        break;
+    case 0x4A:
+        func_80076338(arg0, 0x1F, 1, 0x200, &arg0->unkCC, func_8007A09C);
+        break;
+    case 0x4B:
+        func_80076338(arg0, 0x18, 1, 0x200, &arg0->unkCC, func_8007A09C);
+        break;
+    case 0x60:
+        func_80078B0C(arg0);
+        if (arg0->unk64.unk0 != 0x17) {
+            arg0->unk15C = 0;
+            arg0->unk148 = 0;
+            func_8004D04C(0xE, &arg0->unk8, 0x3C, 0);
+        }
+        switch (arg1) {
+        case 1:
+            func_80075460(arg0, 2, 1, 0, 2, (s32)D_80039D18->unk4C, (s32)func_8007843C);
+            state = arg1;
+            arg0->unk64.unkE = 0x200;
+            arg0->unk36 &= ~0x10;
+            break;
+        case 2:
+            func_80075460(arg0, 4, 1, 0, 2, (s32)D_80039D18->unk4C, (s32)func_8007843C);
+            state = arg1;
+            arg0->unk64.unkE = 0x200;
+            arg0->unk36 &= ~0x10;
+            break;
+        case 3:
+            func_80075460(arg0, 6, 1, 0, 2, (s32)D_80039D18->unk4C, (s32)func_8007843C);
+            state = arg1;
+            arg0->unk64.unkE = 0x200;
+            arg0->unk36 &= ~0x10;
+            break;
+        case 6:
+            func_80075460(arg0, 0xF, 1, 0, 2, (s32)D_80039D18->unk4C, (s32)func_8007843C);
+            state = arg1;
+            arg0->unk64.unkE = 0x200;
+            arg0->unk36 &= ~0x10;
+            break;
+        case 7:
+            func_80075460(arg0, 0x11, 1, 0, 2, (s32)D_80039D18->unk4C, (s32)func_8007843C);
+            state = arg1;
+            arg0->unk64.unkE = 0x200;
+            arg0->unk36 &= ~0x10;
+            break;
+        case 8:
+            func_80075460(arg0, 0x13, 1, 0, 2, (s32)D_80039D18->unk4C, (s32)func_8007843C);
+            state = arg1;
+            arg0->unk64.unkE = 0x200;
+            arg0->unk36 &= ~0x10;
+            break;
+        case 4:
+            func_80075460(arg0, 9, 1, 0, 2, (s32)D_80039D18->unk4C, (s32)func_8007843C);
+            state = arg1;
+            arg0->unk64.unkE = 0x200;
+            arg0->unk36 &= ~0x10;
+            break;
+        case 5:
+            func_80075460(arg0, 0xC, 1, 0, 2, (s32)D_80039D18->unk4C, (s32)func_8007843C);
+            state = arg1;
+            arg0->unk64.unkE = 0x200;
+            arg0->unk36 &= ~0x10;
+            break;
+        case 9:
+            func_800753D8(arg0, 0x15, 1, 2, D_80039D18->unk214, D_80039D18->unk216, (s32)func_8007888C);
+            state = arg1;
+            arg0->unk36 &= ~0x10;
+            break;
+        case 10:
+            func_800753D8(arg0, 0x15, 1, 3, -D_80039D18->unk214, -D_80039D18->unk216, (s32)func_800789A4);
+            state = arg1;
+            arg0->unk36 &= ~0x10;
+            break;
+        default:
+            if (arg0->unk64.unk0 == 0x17) {
+                if (func_8004EE14(&arg0->unk64) != 0) {
+                    arg0->unk36 &= ~0x10;
+                    func_800752F8(arg0, 0, 1, (s32)func_80078344);
+                } else {
+                    func_80075368(arg0, 0x17, 1, (s32)func_800783C0);
+                }
+            } else {
+                func_80075368(arg0, 0x17, 1, (s32)func_800783C0);
+                *(Sub8004DE88 *)&arg0->unkCC = D_80039C78;
+            }
+            arg0->unk64.unkE = 0x200;
+            break;
+        }
+        break;
+    case 0x61:
+        if (arg0->unk64.unk0 == 0x24) {
+            if (func_8004EE14(&arg0->unk64) != 0) {
+                arg0->unk36 &= ~0x10;
+                func_800752F8(arg0, 0, 1, (s32)func_80078344);
+            } else {
+                func_80075368(arg0, 0x24, 1, (s32)func_800783C0);
+            }
+            break;
+        }
+        arg0->unk15C = 0;
+        arg0->unk148 = 0;
+        func_80075368(arg0, 0x24, 1, (s32)func_800783C0);
+        func_8004EC58(&arg0->unk64, 1, (s32)&D_80039D18->unk4C->unk8);
+        *(Sub8004DE88 *)&arg0->unkCC = D_80039C78;
+        if (arg0->unk2E <= arg0->unk8.unk2 && arg0->unk2E >= arg0->unk8.unk2 - arg0->unk2A) {
+            func_800771CC(arg0, 0x64, 5, 0x12C, 0x2BC, 0x64, 0x12C, 0x40);
+        }
+        break;
+    case 0x30:
+        func_800760AC(arg0, 0x30, 1, 0x200, &arg0->unkCC, func_80079C94);
+        break;
+    case 0x31:
+        func_800760AC(arg0, 0x34, 1, 0x200, &arg0->unkCC, func_80079C94);
+        break;
+    case 0x32:
+        func_800760AC(arg0, 0x35, 1, 0x200, &arg0->unkCC, func_80079C94);
+        break;
+    case 0x35:
+        func_800760AC(arg0, 0x31, 1, 0x200, &arg0->unkCC, func_80079C94);
+        break;
+    case 0x37:
+        func_800760AC(arg0, 0x37, 1, 0x200, &arg0->unkCC, func_80079C94);
+        break;
+    case 0x33:
+        func_800760AC(arg0, 0x32, 1, 0x200, &arg0->unkCC, func_80079C94);
+        break;
+    case 0x34:
+        func_800760AC(arg0, 0x33, 1, 0x200, &arg0->unkCC, func_80079C94);
+        break;
+    case 0x38:
+        x = arg0->unkCC;
+        if ((x < 0 ? -x : x) < 0x15) {
+            z = arg0->unkD0;
+            if (z < 0) {
+                z = -z;
+            }
+            if (z < 0x15) {
+                goto stop;
+            }
+        }
+        dir = -ratan2(x, arg0->unkD0) - arg0->unk10.unk2;
+        dir = (dir + 0x100) >> 9 & 7;
+        switch (dir) {
+        case 0:
+            func_800760AC(arg0, 0x31, 1, 0x200, &arg0->unkCC, func_80079C94);
+            break;
+        case 1:
+            func_800760AC(arg0, 0x37, 1, 0x200, &arg0->unkCC, func_80079C94);
+            break;
+        case 2:
+            func_800760AC(arg0, 0x33, 1, 0x200, &arg0->unkCC, func_80079C94);
+            break;
+        case 3:
+            func_800760AC(arg0, 0x35, 1, 0x200, &arg0->unkCC, func_80079C94);
+            break;
+        case 4:
+            func_800760AC(arg0, 0x30, 1, 0x200, &arg0->unkCC, func_80079C94);
+            break;
+        case 5:
+            func_800760AC(arg0, 0x34, 1, 0x200, &arg0->unkCC, func_80079C94);
+            break;
+        case 6:
+            func_800760AC(arg0, 0x32, 1, 0x200, &arg0->unkCC, func_80079C94);
+            break;
+        case 7:
+            func_800760AC(arg0, 0x36, 1, 0x200, &arg0->unkCC, func_80079C94);
+            break;
+        }
+        break;
+    case 0x36:
+        func_800760AC(arg0, 0x36, 1, 0x200, &arg0->unkCC, func_80079C94);
+        break;
+    stop:
+        func_800752F8(arg0, 0, 1, (s32)func_80078344);
+        func_80078B0C(arg0);
+        arg0->unk64.unkE = 0x200;
+        break;
+    case 0x20:
+        if (arg0->unk64.unk0 == 0x38 && func_8004EE14(&arg0->unk64) != 0) {
+            arg0->unk36 &= ~0x10;
+            func_8007A590();
+        }
+        func_80072B20(1);
+        if (arg0->unk64.unk0 != 0x38 || arg0->unk64.unkA < 7) {
+            func_80075460(arg0, 0x38, 1, 0, 0, 0, (s32)func_80079144);
+        } else {
+            if (arg0->unk64.unkA == 7) {
+                func_80014728(arg0->unk10.unk2, (Sub8004DE88 *)&arg0->unkCC);
+            }
+            func_80078D08(arg0, 0x38, func_80079144);
+        }
+        func_80072B20(0);
+        arg0->unk64.unkE = 0x400;
+        break;
+    case 0x21:
+        if (arg0->unk64.unk0 == 0x2F && func_8004EE14(&arg0->unk64) != 0) {
+            arg0->unk36 &= ~0x10;
+            func_8007A590();
+        }
+        func_80076338(arg0, 0x2F, 1, 0x400, &arg0->unkCC, func_800797D0);
+        break;
+    case 0x22:
+        if (arg0->unk64.unk0 != 0x2D && arg0->unk64.unk0 != 0x2E) {
+            *(Sub8004DE88 *)&arg0->unkCC = D_80039C78;
+        }
+        func_80075EF0(arg0, D_80039D18->unk1A, 1, &arg0->unkCC, func_800789D8);
+        break;
+    case 0x23:
+        if (arg0->unk64.unkC < 0) {
+            if (func_8004EE14(&arg0->unk64) != 0) {
+                arg0->unk36 &= ~0x10;
+            }
+            func_80075EF0(arg0, D_80039D18->unk1A, -1, &arg0->unkCC, func_800789D8);
+            break;
+        }
+        func_80075EF0(arg0, D_80039D18->unk1A, 1, &arg0->unkCC, func_800789D8);
+        arg0->unk64.unkC = -1;
+        arg0->unk64.unk6 = arg0->unk28;
+        arg0->unk64.unk8 = arg0->unk2A;
+        break;
+    case 0x80:
+        func_8007668C(arg0, arg0->unk64.unk0, 1, 0x400, &arg0->unkCC, -1, func_8007A3C8);
+        break;
+    case 0x81:
+        func_80076638(arg0, arg0->unk64.unk0, 0x400, &arg0->unkCC, -1, func_8007A09C);
+        break;
+    }
+    if (!(arg0->unk36 & 0x10)) {
+        arg0->unk3C = state;
+    }
+}
 
 INCLUDE_ASM("asm/USA/fdat203/nonmatchings/fdat203", func_8007F414);
 
