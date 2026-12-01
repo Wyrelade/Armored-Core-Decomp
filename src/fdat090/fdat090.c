@@ -222,7 +222,7 @@ void func_801C6B30(Obj801C6A70 *arg0) {
 
 void func_801C6B84(Obj801C5384 *arg0) {
     Sub801C5550 *task;
-    Sub801C6B84 *info;
+    Sub801C6440 *info;
     s32 timer;
 
     if (arg0->unk38->unk0 == 1) {
