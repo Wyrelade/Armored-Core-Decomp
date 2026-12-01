@@ -4,6 +4,7 @@
 #include "common.h"
 
 /* @types */
+
 typedef struct Elem801C4E64 {
     u8 _pad0[0x1C];
     u16 unk1C;
@@ -217,20 +218,13 @@ typedef struct Sub801C4D98 {
     u8 _padC[0x2];
 } Sub801C4D98;
 
-typedef struct Sub801C4E00 {
-    u8 _pad0[0x1C];
-    u16 unk1C;
-    u8 _pad1E[0x2];
-    u8 unk20;
-} Sub801C4E00;
-
 typedef struct Sub801C588C {
     u8 _pad0[0x8];
     s16 unk8;
 } Sub801C588C;
 
 typedef struct Obj801C4C94 {
-    Sub801C4E00 *unk0;
+    Elem801C4E64 *unk0;
     Sub801C588C *unk4;
     Sub801C50B0 unk8;
     u8 _pad10[0x2];
