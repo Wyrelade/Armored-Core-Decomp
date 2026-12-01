@@ -3,7 +3,7 @@
 
 INCLUDE_RODATA("asm/USA/fdat068/nonmatchings/fdat068", D_801C4B40);
 
-void func_801C52E0(Obj801C58D4 *arg0) {
+void func_801C52E0(Obj801CB994 *arg0) {
     Sub801C63FC v;
     s16 angle;
     s32 flip;
@@ -53,7 +53,7 @@ void func_801C52E0(Obj801C58D4 *arg0) {
     }
 }
 
-void func_801C5440(Obj801C58D4 *arg0, u8 arg1) {
+void func_801C5440(Obj801CB994 *arg0, u8 arg1) {
     arg0->unk3C = arg1;
     func_80078598(arg0);
     func_8007732C(arg0, 0, 0, 0, &arg0->unkCC, func_801C52E0);
@@ -61,7 +61,7 @@ void func_801C5440(Obj801C58D4 *arg0, u8 arg1) {
 
 INCLUDE_ASM("asm/USA/fdat068/nonmatchings/fdat068", func_801C5494);
 
-void func_801C55A0(Obj801C58D4 *arg0) {
+void func_801C55A0(Obj801CB994 *arg0) {
     arg0->unk148 = 0xF0;
     arg0->unk15C = 0;
     if (arg0->unk40 != 0xFF) {
@@ -88,7 +88,7 @@ INCLUDE_ASM("asm/USA/fdat068/nonmatchings/fdat068", func_801C56B0);
 
 INCLUDE_ASM("asm/USA/fdat068/nonmatchings/fdat068", func_801C57E4);
 
-void func_801C5838(Obj801C58D4 *arg0) {
+void func_801C5838(Obj801CB994 *arg0) {
     arg0->unk36 = 2;
     arg0->unk50 = func_801C5440;
     arg0->unk54 = func_801C56B0;
@@ -105,7 +105,7 @@ void func_801C5838(Obj801C58D4 *arg0) {
     }
 }
 
-void func_801C58D4(Obj801C58D4 *arg0) {
+void func_801C58D4(Obj801CB994 *arg0) {
     arg0->unk36 = 2;
     arg0->unk108 = &D_801CBA34;
     func_801CB994((Obj801CB994 *)arg0);
@@ -114,7 +114,7 @@ void func_801C58D4(Obj801C58D4 *arg0) {
 
 INCLUDE_ASM("asm/USA/fdat068/nonmatchings/fdat068", func_801C5920);
 
-void func_801C5B78(Obj801C58D4 *arg0) {
+void func_801C5B78(Obj801CB994 *arg0) {
     Sub801C5B78 *task;
 
     task = func_80072120(0);
@@ -124,7 +124,7 @@ void func_801C5B78(Obj801C58D4 *arg0) {
 
 INCLUDE_ASM("asm/USA/fdat068/nonmatchings/fdat068", func_801C5BB4);
 
-void func_801C5CDC(Obj801C58D4 *arg0) {
+void func_801C5CDC(Obj801CB994 *arg0) {
     Sub801C5B78 *task;
 
     task = func_80072120(0);
@@ -182,7 +182,7 @@ void func_801C63D4(void) {
 void func_801C63F4(void) {
 }
 
-void func_801C63FC(Obj801C58D4 *arg0) {
+void func_801C63FC(Obj801CB994 *arg0) {
     if (!(arg0->unk148 & 0xF)) {
         func_8004CE44(arg0->unk108->unk3A, &arg0->unk8, 0x64, -0x50);
         return;
@@ -225,7 +225,7 @@ void func_801C65C0(Obj801C52C0 *arg0, Sub801C5634 *arg1) {
     arg0->unk15C &= ~(1 << arg1->unk9);
 }
 
-void func_801C65E0(Obj801C58D4 *arg0, s32 arg1) {
+void func_801C65E0(Obj801CB994 *arg0, s32 arg1) {
     if (arg0->unk3D != 0xB0) {
         func_8004DE88(&arg0->unk64, &arg0->unkCC);
         arg0->unkCC.unk2 = 0;
