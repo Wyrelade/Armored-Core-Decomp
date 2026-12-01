@@ -92,8 +92,8 @@ void func_801C69BC(Obj801C6A60 *arg0) {
     D_801D0B94[arg0->unkFC].unk0->unk10 = arg0 - D_801A26B8;
     arg0->unk36 = 1;
     arg0->unk108.h.unk0 = 0x28;
-    arg0->unk6A = 0xFA;
-    arg0->unk6C = 0xFA;
+    arg0->unk64.unk6 = 0xFA;
+    arg0->unk64.unk8 = 0xFA;
     arg0->unk50 = NULL;
     arg0->unk54 = NULL;
     arg0->unk10C = 0;

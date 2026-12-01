@@ -14,6 +14,19 @@ typedef union Un801C6A60 {
     Half801C69BC h;
 } Un801C6A60;
 
+typedef struct Sub801C563C {
+    u8 unk0;
+    u8 unk1;
+    u8 unk2;
+    u8 _pad3[0x3];
+    s16 unk6;
+    s16 unk8;
+    s16 unkA;
+    u8 _padC[0xC];
+    s16 unk18;
+    u8 _pad1A[0x1E];
+} Sub801C563C;
+
 typedef struct Obj801C6A60 {
     u8 _pad0[0x32];
     u16 unk32;
@@ -26,10 +39,9 @@ typedef struct Obj801C6A60 {
     void (*unk54)();
     void (*unk58)();
     void (*unk5C)();
-    u8 _pad60[0xA];
-    s16 unk6A;
-    s16 unk6C;
-    u8 _pad6E[0x8E];
+    u8 _pad60[0x4];
+    Sub801C563C unk64;
+    u8 _pad9C[0x60];
     u16 unkFC;
     u8 unkFE;
     u8 _padFF[0x1];
@@ -62,16 +74,6 @@ typedef struct Sub801C52D0 {
     s16 unk4;
     s16 unk6;
 } Sub801C52D0;
-
-typedef struct Sub801C563C {
-    u8 unk0;
-    u8 unk1;
-    u8 _pad2[0x8];
-    s16 unkA;
-    u8 _padC[0xC];
-    s16 unk18;
-    u8 _pad1A[0x1E];
-} Sub801C563C;
 
 typedef struct Sub801C5B7C {
     u8 _pad0[0x1C];
