@@ -4,6 +4,7 @@
 #include "common.h"
 
 /* @types */
+
 typedef struct Sub801C7410 {
     s16 unk0;
     s16 unk2;
@@ -85,10 +86,6 @@ typedef struct Sub801C694C {
     u8 unk9;
 } Sub801C694C;
 
-typedef struct Sub801C6124 {
-    u8 _pad0[0x68];
-} Sub801C6124;
-
 typedef struct Elem801C5454 {
     u8 _pad0[0x3A];
     u8 unk3A;
@@ -119,7 +116,7 @@ typedef struct Obj801C5454 {
     void (*unk58)();
     void (*unk5C)();
     u8 _pad60[0x4];
-    Sub801C6124 unk64;
+    Sub801C75F4 unk64;
     Sub801C7410 unkCC;
     u8 _padD4[0x2C];
     u8 unk100;
@@ -145,7 +142,7 @@ typedef struct Obj801C67F4 {
     void (*unk58)();
     void (*unk5C)();
     u8 _pad60[0x4];
-    Sub801C6124 unk64;
+    Sub801C75F4 unk64;
     u8 _padCC[0x3E];
     s8 unk10A;
     s8 unk10B;
@@ -516,7 +513,7 @@ extern Elem801C5454 D_801CD8E8;
 void func_801CC9A8(Obj801C6864 *arg0);
 Obj801C5454 *func_80078A2C(void);
 void func_80078B14(Obj801C5454 *arg0, u8 *arg1);
-void func_8004E98C(Sub801C6124 *arg0, s32 arg1, s32 arg2, s32 arg3);
+void func_8004E98C(Sub801C75F4 *arg0, s32 arg1, s32 arg2, s32 arg3);
 void func_801C614C(Obj801C5948 *arg0);
 void func_801C6760();
 extern Sub801C6864 D_801CE024;
