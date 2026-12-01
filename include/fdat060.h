@@ -71,6 +71,12 @@ typedef struct Sub801C67E8 {
     u8 unk20;
 } Sub801C67E8;
 
+/* 0x108: the per-kind area: a model entry for some actors, a toggle byte for others */
+typedef union Un801C4F4C_108 {
+    Elem801C6814 *p;
+    u8 b;
+} Un801C4F4C_108;
+
 typedef struct Obj801C4F4C {
     Sub801C67E8 *unk0;
     u8 _pad4[0x4];
@@ -79,7 +85,7 @@ typedef struct Obj801C4F4C {
     u8 _pad18[0x14];
     Sub801C667C *unk2C;
     u8 _pad30[0x6];
-    s16 unk36;
+    u16 unk36;
     Sub801C66B8 *unk38;
     u8 unk3C;
     u8 unk3D;
@@ -100,10 +106,12 @@ typedef struct Obj801C4F4C {
     struct Mdl801C7DA8 *unk60;
     Sub801C69F8 unk64;
     Sub8004DE88 unkCC;
-    u8 _padD4[0x2C];
+    u8 _padD4[0x28];
+    u8 unkFC;
+    u8 _padFD[0x3];
     u8 unk100;
     u8 _pad101[0x7];
-    Elem801C6814 *unk108;
+    Un801C4F4C_108 unk108;
     u8 _pad10C[0x18];
     s16 unk124;
     s16 unk126;
@@ -318,7 +326,7 @@ void func_8008A80C();
 u16 func_80073904(void);
 void func_8004ECA8(Sub801C4EB8 *arg0);
 s32 func_800754D0(Obj801C4F4C *arg0, u8 *arg1);
-void func_80077B78(Obj801C4F4C *arg0, s32 arg1, u16 arg2, u8 arg3, u8 *arg4, s32 arg5, s32 arg6, s32 arg7);
+void func_80077B78(Obj801C4F4C *arg0, s32 arg1, u16 arg2, u8 arg3, u8 *arg4, s32 arg5, s32 arg6, s32 arg7, ...);
 void func_80078E1C(Obj801C4F4C *arg0);
 s32 func_801C66DC(Obj801C4F4C *arg0);
 s32 rand(void);
@@ -351,7 +359,7 @@ extern s32 D_801CC968;
 s32 SquareRoot0(s32 arg0);
 s32 func_801C925C(Obj801C4F4C *arg0, Sub801C7DA8 *arg1, s32 arg2, s32 arg3);
 s32 func_8004EBF8(Sub801C69F8 *arg0);
-s32 func_800745D0(Obj801C4F4C *arg0, Seg801C7DA8 *arg1, s32 arg2, s32 arg3, s32 arg4, s32 arg5, s32 arg6);
+s32 func_800745D0(Obj801C4F4C *arg0, Sub8004DE88 *arg1, s32 arg2, s32 arg3, s32 arg4, ...);
 void VectorNormalSS(Sub8004DE88 *arg0, Sub8004DE88 *arg1);
 void func_801C6F74(Obj801C4F4C *arg0, s32 arg1, s32 arg2, s32 arg3, Sub8004DE88 *arg4);
 void func_80085E98(Obj801C4F4C *arg0, Sub8004DE88 *arg1, Sub8004DE88 *arg2, Sub8004DE88 *arg3, s32 arg4, s32 arg5, s32 arg6, s32 *arg7, s32 arg8, s32 arg9, s32 arg10, s32 *arg11, s32 *arg12, s32 arg13, s32 arg14);

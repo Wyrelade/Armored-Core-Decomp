@@ -122,7 +122,7 @@ void func_801C6A80(Obj801C4F4C *arg0) {
 
 void func_801C6B1C(Obj801C4F4C *arg0) {
     arg0->unk36 = 2;
-    arg0->unk108 = &D_801CC410;
+    arg0->unk108.p = &D_801CC410;
     func_801CC28C(arg0);
     arg0->unk164 *= 4;
 }
@@ -146,10 +146,10 @@ void func_801C6CD4(void) {
 
 void func_801C6CF4(Obj801C4F4C *arg0) {
     if (!(arg0->unk148 & 0xF)) {
-        func_8004CE44(arg0->unk108->unk3A, &arg0->unk8, 0x64, -0x50);
+        func_8004CE44(arg0->unk108.p->unk3A, &arg0->unk8, 0x64, -0x50);
         return;
     }
-    func_8004CC30(arg0->unk108->unk3B, D_801A5DC0->unk1000, &arg0->unk8, 0x64, 0x1F40, 0x2710, -0x30);
+    func_8004CC30(arg0->unk108.p->unk3B, D_801A5DC0->unk1000, &arg0->unk8, 0x64, 0x1F40, 0x2710, -0x30);
 }
 
 void func_801C6D74(Obj801C4F4C *arg0, Sub801C5634 *arg1) {
@@ -276,7 +276,7 @@ void func_801C94E8(Obj801C4F4C *arg0, Sub801C7DA8 *arg1) {
     s32 unused[2];
 
     tbl = &D_8008E658[arg1->unk2 & 0xF];
-    sub = arg0->unk108;
+    sub = arg0->unk108.p;
     ok = func_801C925C(arg0, arg1, 0, tbl->unk0);
     if (sub->unk0 != 0
         || (arg0->unk3C == 0x22 && arg0->unk64.unk0 == arg0->unk135 && func_8004EBF8(&arg0->unk64))) {
@@ -304,18 +304,18 @@ void func_801C94E8(Obj801C4F4C *arg0, Sub801C7DA8 *arg1) {
             arg0->unk3E = arg1->unk10;
         }
         if (!(arg1->unk2 & 0x40)) {
-            hit = func_800745D0(arg0, &seg, arg1->unk5, arg1->unk6, 2, 0, 1);
+            hit = func_800745D0(arg0, &seg.unk0, arg1->unk5, arg1->unk6, 2, 0, 1);
         } else if (arg0->unk3E & 1) {
-            hit = func_800745D0(arg0, &seg, arg1->unk5, arg1->unk6, 2, 0, 1);
+            hit = func_800745D0(arg0, &seg.unk0, arg1->unk5, arg1->unk6, 2, 0, 1);
         } else {
-            hit = func_800745D0(arg0, &seg, arg1->unk7, arg1->unk8, 2, 0, 1);
+            hit = func_800745D0(arg0, &seg.unk0, arg1->unk7, arg1->unk8, 2, 0, 1);
         }
         if (hit != 0) {
             seg.unk8.unk0 -= seg.unk0.unk0;
             seg.unk8.unk2 -= seg.unk0.unk2;
             seg.unk8.unk4 -= seg.unk0.unk4;
             VectorNormalSS(&seg.unk8, &seg.unk8);
-            scale = (arg0->unk108->unk24 * tbl->unk2) >> 8;
+            scale = (arg0->unk108.p->unk24 * tbl->unk2) >> 8;
             if (scale != 0) {
                 arg0->unkCC.unk0 -= (seg.unk8.unk0 * scale) >> 6;
                 arg0->unkCC.unk2 -= (seg.unk8.unk2 * scale) >> 6;
