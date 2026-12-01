@@ -126,12 +126,6 @@ typedef struct Obj8007A19C {
     u8 unk1000[1];
 } Obj8007A19C;
 
-typedef struct Elem801C5384 {
-    u8 _pad0[0x3A];
-    u8 unk3A;
-    u8 unk3B;
-} Elem801C5384;
-
 typedef struct Obj801C5384 {
     u8 _pad0[0x8];
     Sub801C55B4 unk8;
@@ -153,7 +147,7 @@ typedef struct Obj801C5384 {
     Sub801C5798 unk64;
     Sub801C55B4 unkCC;
     u8 _padD4[0x34];
-    Elem801C5384 *unk108;
+    Elem801C52C0 *unk108;
     u8 _pad10C[0x3C];
     u16 unk148;
     u8 _pad14A[0x12];
@@ -492,7 +486,7 @@ typedef struct Part801C7DA8 {
 } Part801C7DA8;
 
 /* @externs */
-extern Elem801C5384 D_801CCB98;
+extern Elem801C52C0 D_801CCB98;
 void func_801CCB4C(Obj801C52C0 *arg0);
 Sub801C5550 *func_80072120(s32 arg0);
 void func_801C67DC();
