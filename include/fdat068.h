@@ -28,7 +28,8 @@ typedef struct Sub801C63FC {
 
 typedef struct Sub801C65E0 {
     u8 unk0;
-    u8 _pad1[0x5];
+    u8 unk1;
+    u8 _pad2[0x4];
     s16 unk6;
     s16 unk8;
     s16 unkA;
@@ -135,16 +136,6 @@ typedef struct Elem801C52C0 {
     u8 _pad3C[0x508];
 } Elem801C52C0;
 
-typedef struct Sub801C5798 {
-    u8 unk0;
-    u8 unk1;
-    u8 _pad2[0x8];
-    s16 unkA;
-    u8 _padC[0xC];
-    s16 unk18;
-    u8 _pad1A[0x4E];
-} Sub801C5798;
-
 typedef struct Obj801C52C0 {
     u8 _pad0[0x8];
     Sub801C63FC unk8;
@@ -170,7 +161,7 @@ typedef struct Obj801C52C0 {
     void (*unk58)();
     void (*unk5C)();
     struct Mdl801C7DA8 *unk60;
-    Sub801C5798 unk64;
+    Sub801C65E0 unk64;
     Sub801C63FC unkCC;
     u8 _padD4[0x2C];
     u8 unk100;
@@ -225,7 +216,7 @@ typedef struct Obj801CA400 {
     u8 _pad42[0xE];
     void (*unk50)();
     u8 _pad54[0x10];
-    Sub801C5798 unk64;
+    Sub801C65E0 unk64;
     u8 _padCC[0x3C];
     Elem801C52C0 *unk108;
 } Obj801CA400;
@@ -372,7 +363,7 @@ void func_80014338(Sub801C63FC *arg0, s32 arg1, Sub801C63FC *arg2);
 void func_800143B8(Sub801C63FC *arg0, s32 arg1, s32 arg2, Sub801C63FC *arg3);
 s32 func_8004F080(Sub801C65E0 *arg0, Sub801C63FC *arg1);
 void func_80075FC0(Obj801CA400 *arg0);
-s32 func_8004F024(Sub801C5798 *arg0, Sub801C63FC *arg1);
+s32 func_8004F024(Sub801C65E0 *arg0, Sub801C63FC *arg1);
 void func_80078250(Obj801CA400 *arg0, u8 arg1, u8 arg2, s32 arg3, s32 arg4, s32 arg5, s32 arg6, s32 arg7);
 void func_8007847C(Obj801CA400 *arg0, s32 arg1, s32 arg2, s32 arg3, s32 arg4, s32 arg5, s32 arg6, s32 arg7);
 extern Tbl801C7DA8 D_8008E658[];
@@ -385,7 +376,7 @@ extern s32 D_801CBF94;
 extern s32 D_801CBF98;
 s32 SquareRoot0(s32 arg0);
 s32 func_801C8964(Obj801C52C0 *arg0, Sub801C7DA8 *arg1, s32 arg2, s32 arg3);
-s32 func_8004EBF8(Sub801C5798 *arg0);
+s32 func_8004EBF8(Sub801C65E0 *arg0);
 s32 func_800745D0(Obj801C52C0 *arg0, Seg801C7DA8 *arg1, s32 arg2, s32 arg3, s32 arg4, s32 arg5, s32 arg6);
 void VectorNormalSS(Sub801C63FC *arg0, Sub801C63FC *arg1);
 void func_801C667C(Obj801C52C0 *arg0, s32 arg1, s32 arg2, s32 arg3, Sub801C63FC *arg4);
