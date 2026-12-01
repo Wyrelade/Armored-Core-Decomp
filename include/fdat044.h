@@ -4,6 +4,7 @@
 #include "common.h"
 
 /* @types */
+
 typedef struct Elem801C52C0 {
     u8 unk0;
     u8 unk1[0x8];
@@ -158,20 +159,6 @@ typedef struct Obj801C5C04 {
     u8 unk1000[1];
 } Obj801C5C04;
 
-typedef struct Sub801C5798 {
-    u8 unk0;
-    u8 unk1;
-    u8 _pad2[0x4];
-    s16 unk6;
-    s16 unk8;
-    s16 unkA;
-    s16 unkC;
-    s16 unkE;
-    u8 _pad10[0x8];
-    s16 unk18;
-    u8 _pad1A[0x4E];
-} Sub801C5798;
-
 typedef struct Obj801C52C0_fdat000 {
     Sub801C4DE4 *unk0;
     u8 _pad4[0x4];
@@ -198,7 +185,7 @@ typedef struct Obj801C52C0_fdat000 {
     void (*unk58)();
     void (*unk5C)();
     struct Mdl801C7DA8 *unk60;
-    Sub801C5798 unk64;
+    Sub801C52C0 unk64;
     Sub801C5C04 unkCC;
     u8 _padD4[0x2C];
     u8 unk100;
@@ -402,7 +389,7 @@ typedef struct View801CB134 {
     u8 _pad42[0xE];
     void (*unk50)();
     u8 _pad54[0x10];
-    Sub801C5798 unk64;
+    Sub801C52C0 unk64;
     Sub801C5C04 unkCC;
     u8 _padD4[0x34];
     Elem801C52C0 *unk108;
@@ -504,8 +491,8 @@ void func_801C8340();
 void func_801CAED0(struct Obj801CAED0 *arg0);
 s32 ratan2(s32 arg0, s32 arg1);
 s32 abs(s32 arg0);
-s32 func_8004EAD0(Sub801C5798 *arg0);
-void func_8004EA3C(Sub801C5798 *arg0, s32 arg1, u8 *arg2);
+s32 func_8004EAD0(Sub801C52C0 *arg0);
+void func_8004EA3C(Sub801C52C0 *arg0, s32 arg1, u8 *arg2);
 s32 func_80074FA4(View801CB134 *arg0, Sub801C5C04 *arg1);
 void func_80076578(View801CB134 *arg0, s32 arg1, s32 arg2, void (*arg3)());
 void func_800765E8(View801CB134 *arg0, s32 arg1, s32 arg2, void (*arg3)());
