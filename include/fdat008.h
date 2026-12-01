@@ -165,7 +165,7 @@ typedef struct Obj801C52C0 {
     u8 _pad46[0x2];
     struct Obj801C52C0 *unk48;
     u8 _pad4C[0x4];
-    void (*unk50)();
+    void (*unk50)(struct Obj801C52C0 *, u8);
     void (*unk54)();
     void (*unk58)();
     void (*unk5C)();
