@@ -1,7 +1,7 @@
 #include "common.h"
 #include "fdat090.h"
 
-void func_801C5384(Obj801C5384 *arg0) {
+void func_801C5384(Obj801C52C0 *arg0) {
     arg0->unk36 = 2;
     arg0->unk108 = &D_801CCB98;
     func_801CCB4C(arg0);
@@ -183,7 +183,7 @@ INCLUDE_ASM("asm/USA/fdat090/nonmatchings/fdat090", func_801C66D0);
 
 INCLUDE_ASM("asm/USA/fdat090/nonmatchings/fdat090", func_801C67DC);
 
-void func_801C6A34(Obj801C5384 *arg0) {
+void func_801C6A34(Obj801C52C0 *arg0) {
     Sub801C5550 *task;
 
     task = func_80072120(0);
@@ -220,7 +220,7 @@ void func_801C6B30(Obj801C6A70 *arg0) {
     arg0->unk2C->unk0 = func_801C6A70;
 }
 
-void func_801C6B84(Obj801C5384 *arg0) {
+void func_801C6B84(Obj801C52C0 *arg0) {
     Sub801C5550 *task;
     Sub801C6440 *info;
     s32 timer;
