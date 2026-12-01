@@ -2472,6 +2472,202 @@ typedef struct Elem8005414C {
     s16 unkE[3];
 } Elem8005414C;
 
+typedef struct Vtx8005C910 {
+    s32 unk0;
+    s16 unk4;
+    s16 unk6;
+    s32 unk8;
+    s32 unkC;
+} Vtx8005C910;
+
+typedef struct Rot8005BAA8 {
+    s16 m[3][3];
+    s16 pad;
+} Rot8005BAA8;
+
+typedef struct Mat8005BAA8 {
+    s16 m[3][3];
+    s16 pad;
+    s32 t[3];
+} Mat8005BAA8;
+
+typedef struct Light8005BAA8 {
+    Rot8005BAA8 unk0[4];
+    s16 unk50[3][3];
+    u8 unk62;
+    u8 unk63;
+    u8 unk64;
+    u8 _pad65;
+    u16 unk66;
+} Light8005BAA8;
+
+typedef struct Sub8007229C {
+    void (*unk0)();
+    void (*unk4)();
+} Sub8007229C;
+
+typedef struct Elem8007229C {
+    u8 _pad0[0x10];
+    s16 unk10;
+    s16 unk12;
+    s16 unk14;
+    s16 unk16;
+    s16 unk18;
+    s16 unk1A;
+    s16 unk1C;
+    s16 unk1E;
+    s16 unk20;
+    s16 unk22;
+    s16 unk24;
+    s16 unk26;
+    u16 *unk28;
+    Sub8007229C *unk2C;
+    u32 unk30_0 : 8;
+    u32 unk30_8 : 1;
+    u32 unk30_9 : 3;
+    u32 unk30_12 : 1;
+    u32 unk30_13 : 1;
+    u32 unk30_14 : 14;
+    u32 unk30_28 : 4;
+    u32 unk34_0 : 12;
+    u32 unk34_12 : 12;
+    u32 unk34_24 : 1;
+    u32 unk34_25 : 7;
+    u8 _pad38[0x8];
+} Elem8007229C;
+
+typedef struct Sv80060B08 {
+    s16 unk0;
+    s16 unk2;
+    s16 unk4;
+    s16 unk6;
+} Sv80060B08;
+
+typedef struct Elem80060C54 {
+    Sv80060B08 unk0;
+    s16 unk8;
+    u8 unkA;
+    u8 unkB;
+    u8 unkC;
+    u8 unkD;
+    u8 _padE[0x2];
+} Elem80060C54;
+
+typedef struct Tag8005C910 {
+    u32 addr : 24;
+    u32 len : 8;
+} Tag8005C910;
+
+typedef struct Rgbc8005C910 {
+    u8 r;
+    u8 g;
+    u8 b;
+    u8 code;
+} Rgbc8005C910;
+
+typedef union Col8005C910 {
+    s32 w;
+    Rgbc8005C910 c;
+} Col8005C910;
+
+typedef struct Ft38005C910 {
+    Tag8005C910 tag;
+    Col8005C910 unk4;
+    s32 unk8;
+    s32 unkC;
+    s32 unk10;
+    s32 unk14;
+    s32 unk18;
+    u16 unk1C;
+    u16 unk1E;
+} Ft38005C910;
+
+typedef struct Ft48005C910 {
+    Tag8005C910 tag;
+    Col8005C910 unk4;
+    s32 unk8;
+    s32 unkC;
+    s32 unk10;
+    s32 unk14;
+    s32 unk18;
+    u16 unk1C;
+    u16 unk1E;
+    s32 unk20;
+    u16 unk24;
+    u16 unk26;
+} Ft48005C910;
+
+typedef struct Pk8005C910 {
+    s32 unk0;
+    s32 unk4;
+    u16 unk8;
+    u16 unkA;
+    u16 unkC;
+    u16 unkE;
+    u16 unk10;
+    u16 unk12;
+    u16 unk14;
+    u16 unk16;
+    u16 unk18;
+    u16 unk1A;
+} Pk8005C910;
+
+typedef struct Part8005C910 {
+    s32 unk0;
+    u16 unk4;
+    u16 unk6;
+    u8 *unk8;
+    u8 _padC[0x2];
+    u16 unkE;
+    u32 *unk10;
+    u16 unk14;
+    u8 _pad16[0x6];
+} Part8005C910;
+
+typedef struct Tmd8005C910 {
+    u8 _pad0[0xC];
+    Part8005C910 unkC[1];
+} Tmd8005C910;
+
+typedef struct PkHdr8005C910 {
+    u8 unk0;
+    u8 len;
+    u8 unk2;
+    u8 mode;
+} PkHdr8005C910;
+
+typedef union PkWord8005C910 {
+    u32 w;
+    PkHdr8005C910 b;
+} PkWord8005C910;
+
+typedef struct Cv8005C910 {
+    u8 r;
+    u8 g;
+    u8 b;
+    u8 cd;
+} Cv8005C910;
+
+typedef union CvWord8005C910 {
+    s32 w;
+    Cv8005C910 c;
+} CvWord8005C910;
+
+typedef struct Spad8005C910 {
+    u8 _pad0[0x4];
+    u8 *unk4;
+    u8 *unk8;
+    PkWord8005C910 unkC;
+    Part8005C910 *unk10;
+    u8 _pad14[0x4];
+    s32 unk18;
+    u32 *unk1C;
+    s32 unk20;
+    s32 unk24;
+    s32 unk28;
+    CvWord8005C910 unk2C;
+} Spad8005C910;
+
 /* @externs */
 extern u8 D_800895C8;
 s32 func_800309A8(s32 arg0, s32 arg1, void (*arg2)(void));
