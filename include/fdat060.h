@@ -67,8 +67,11 @@ typedef struct Elem801C6814 {
 typedef struct Sub801C67E8 {
     u8 _pad0[0x1C];
     u16 unk1C;
-    u8 _pad1E[0x2];
+    u16 unk1E;
     u8 unk20;
+    u8 unk21;
+    u8 _pad22[0x2];
+    u8 unk24;
 } Sub801C67E8;
 
 /* 0x108: the per-kind area: a model entry for some actors, a toggle byte for others */
