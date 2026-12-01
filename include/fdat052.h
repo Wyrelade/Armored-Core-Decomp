@@ -53,7 +53,7 @@ typedef struct Obj801C6864 {
     u8 _pad3E[0x3];
     u8 unk41;
     u8 _pad42[0xE];
-    void (*unk50)();
+    void (*unk50)(struct Obj801C6864 *, u8);
     void (*unk54)();
     void (*unk58)();
     void (*unk5C)();
