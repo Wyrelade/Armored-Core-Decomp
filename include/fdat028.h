@@ -258,7 +258,7 @@ typedef struct Obj801C52C0_fdat000 {
     s16 unk44;
     u8 _pad46[0xA];
     void (*unk50)(struct Obj801C52C0_fdat000 *, u8);
-    void (*unk54)();
+    void (*unk54)(struct Obj801C52C0_fdat000 *, s32);
     void (*unk58)();
     void (*unk5C)();
     u8 _pad60[0x4];
