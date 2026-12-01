@@ -280,7 +280,7 @@ typedef struct Obj801C52C0_fdat000 {
     u8 _pad10[0x1C];
     Sub801C5550 *unk2C;
     u8 _pad30[0x6];
-    s16 unk36;
+    u16 unk36;
     struct Sub801C5314 *unk38;
     u8 unk3C;
     u8 unk3D;
