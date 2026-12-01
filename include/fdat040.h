@@ -4,10 +4,25 @@
 #include "common.h"
 
 /* @types */
+
 typedef struct Elem801C52F0 {
-    u8 _pad0[0x3A];
+    u8 unk0;
+    u8 unk1[0x8];
+    u8 unk9[0x4];
+    u8 unkD[0x9];
+    u16 unk16;
+    u8 _pad18[0xA];
+    u16 unk22;
+    u16 unk24;
+    u8 _pad26[0xA];
+    u8 unk30;
+    u8 unk31;
+    u8 unk32;
+    u8 unk33;
+    u8 _pad34[0x6];
     u8 unk3A;
     u8 unk3B;
+    u8 _pad3C[0x508];
 } Elem801C52F0;
 
 typedef struct Sub801C6A24 {
@@ -114,26 +129,6 @@ typedef struct Sub801C5458 {
     u8 _pad1A[0x1E];
 } Sub801C5458;
 
-typedef struct Elem801C52C0 {
-    u8 unk0;
-    u8 unk1[0x8];
-    u8 unk9[0x4];
-    u8 unkD[0x9];
-    u16 unk16;
-    u8 _pad18[0xA];
-    u16 unk22;
-    u16 unk24;
-    u8 _pad26[0xA];
-    u8 unk30;
-    u8 unk31;
-    u8 unk32;
-    u8 unk33;
-    u8 _pad34[0x6];
-    u8 unk3A;
-    u8 unk3B;
-    u8 _pad3C[0x508];
-} Elem801C52C0;
-
 typedef struct Obj801C52C0 {
     u8 _pad0[0x8];
     Sub801C6AA0 unk8;
@@ -164,7 +159,7 @@ typedef struct Obj801C52C0 {
     u16 unkFC;
     u16 unkFE;
     u8 _pad100[0x8];
-    Elem801C52C0 *unk108;
+    Elem801C52F0 *unk108;
     u8 _pad10C[0x3C];
     u16 unk148;
     u8 unk14A[4];
@@ -220,7 +215,7 @@ typedef struct Obj801C52C0_fdat000 {
     u8 _padD4[0x2C];
     u8 unk100;
     u8 _pad101[0x7];
-    Elem801C52C0 *unk108;
+    Elem801C52F0 *unk108;
     u8 _pad10C[0x18];
     s16 unk124;
     s16 unk126;
@@ -454,7 +449,7 @@ typedef struct Obj801C95A8 {
     Sub801C6C84 unk64;
     Sub801C6AA0 unkCC;
     u8 _padD4[0x34];
-    Elem801C52C0 *unk108;
+    Elem801C52F0 *unk108;
     u8 _pad10C[0x29];
     u8 unk135;
     u8 _pad136[0x12];
@@ -489,7 +484,7 @@ typedef struct View801C9294 {
     Sub801C6C84 unk64;
     Sub801C6AA0 unkCC;
     u8 _padD4[0x34];
-    Elem801C52C0 *unk108;
+    Elem801C52F0 *unk108;
     u8 _pad10C[0x27];
     u8 unk133;
     u8 _pad134[0x1];
@@ -558,7 +553,7 @@ typedef struct Part801C7DA8 {
 
 /* @externs */
 void func_801CC038(Obj801C52F0 *arg0);
-extern Elem801C52C0 D_801CC084;
+extern Elem801C52F0 D_801CC084;
 extern Elem801C52F0 D_801CC5C8;
 Sub801C6020 *func_80072120(s32 arg0);
 void func_801C5E5C();
