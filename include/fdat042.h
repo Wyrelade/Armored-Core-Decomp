@@ -66,45 +66,13 @@ typedef struct Sub801C6E3C {
     u8 _pad1A[0x4E];
 } Sub801C6E3C;
 
-typedef struct Obj801C6554 {
-    u8 _pad0[0x8];
-    Sub801C7910 unk8;
-    u8 _pad10[0x1C];
-    Sub801C70F0 *unk2C;
-    u8 _pad30[0x6];
-    s16 unk36;
-    u8 _pad38[0x4];
-    u8 unk3C;
-    u8 unk3D;
-    u8 _pad3E[0x2];
-    u8 unk40;
-    u8 unk41;
-    u8 unk42;
-    u8 _pad43;
-    s16 unk44;
-    u8 _pad46[0xA];
-    void (*unk50)();
-    void (*unk54)();
-    void (*unk58)();
-    void (*unk5C)();
-    u8 _pad60[0x4];
-    Sub801C6E3C unk64;
-    Sub801C7910 unkCC;
-    u8 _padD4[0x34];
-    Elem801C659C *unk108;
-    u8 _pad10C[0x3C];
-    u16 unk148;
-    u8 _pad14A[0x12];
-    s32 unk15C;
-} Obj801C6554;
-
 typedef struct Sub801C5680 {
     u16 unk0;
     u8 _pad2[0x5];
     s8 unk7;
 } Sub801C5680;
 
-typedef struct Obj801C52C0 {
+typedef struct Obj801C6554 {
     u8 _pad0[0x8];
     Sub801C7910 unk8;
     u8 _pad10[0x1C];
@@ -116,10 +84,13 @@ typedef struct Obj801C52C0 {
     u8 unk3D;
     u8 unk3E;
     u8 unk3F;
-    u8 _pad40[0x1];
+    u8 unk40;
     u8 unk41;
-    u8 _pad42[0x6];
-    struct Obj801C52C0 *unk48;
+    u8 unk42;
+    u8 _pad43[0x1];
+    s16 unk44;
+    u8 _pad46[0x2];
+    struct Obj801C6554 *unk48;
     u8 _pad4C[0x4];
     void (*unk50)();
     void (*unk54)();
@@ -140,7 +111,7 @@ typedef struct Obj801C52C0 {
     u16 unk148;
     u8 _pad14A[0x12];
     s32 unk15C;
-} Obj801C52C0;
+} Obj801C6554;
 
 typedef struct Obj801C7360 {
     u8 _pad0[0x8];
@@ -511,7 +482,7 @@ typedef struct Elem801C65CC {
 void func_801C55AC(Obj801C4EB8 *arg0);
 void func_801C6480(Obj801C6554 *arg0);
 extern Elem801C659C D_801CCFD8;
-void func_801CCEA8(Obj801C52C0 *arg0);
+void func_801CCEA8(Obj801C6554 *arg0);
 void func_8004E98C(Sub801C6E3C *arg0, s32 arg1, s32 arg2, s32 arg3);
 void func_801C6D64(Obj801C5D08 *arg0);
 Sub801C70F0 *func_80072120(s32 arg0);
@@ -601,15 +572,15 @@ extern s32 D_801CD674;
 extern s32 D_801CD678;
 extern s32 D_801CD67C;
 s32 SquareRoot0(s32 arg0);
-s32 func_801C9E78(Obj801C52C0 *arg0, Sub801C7DA8 *arg1, s32 arg2, s32 arg3);
+s32 func_801C9E78(Obj801C6554 *arg0, Sub801C7DA8 *arg1, s32 arg2, s32 arg3);
 void VectorNormalSS(Sub801C7910 *arg0, Sub801C7910 *arg1);
-void func_801C7B90(Obj801C52C0 *arg0, s32 arg1, s32 arg2, s32 arg3, Sub801C7910 *arg4);
-void func_80085E98(Obj801C52C0 *arg0, Sub801C7910 *arg1, Sub801C7910 *arg2, Sub801C7910 *arg3, s32 arg4, s32 arg5, s32 arg6, s32 *arg7, s32 arg8, s32 arg9, s32 arg10, s32 *arg11, s32 *arg12, s32 arg13, s32 arg14);
-void func_800889B4(Obj801C52C0 *arg0, Sub801C7910 *arg1, Sub801C7910 *arg2, Sub801C7910 *arg3, s32 arg4, s32 arg5);
+void func_801C7B90(Obj801C6554 *arg0, s32 arg1, s32 arg2, s32 arg3, Sub801C7910 *arg4);
+void func_80085E98(Obj801C6554 *arg0, Sub801C7910 *arg1, Sub801C7910 *arg2, Sub801C7910 *arg3, s32 arg4, s32 arg5, s32 arg6, s32 *arg7, s32 arg8, s32 arg9, s32 arg10, s32 *arg11, s32 *arg12, s32 arg13, s32 arg14);
+void func_800889B4(Obj801C6554 *arg0, Sub801C7910 *arg1, Sub801C7910 *arg2, Sub801C7910 *arg3, s32 arg4, s32 arg5);
 void func_80014AE4(s32 arg0, s32 arg1, s32 arg2, Sub801C7910 *arg3);
-void func_80086448(Obj801C52C0 *arg0, Sub801C7910 *arg1, Sub801C7910 *arg2, Sub801C7910 *arg3, Sub801C7910 *arg4, s32 arg5, s32 arg6, s32 arg7);
-void func_8008840C(Obj801C52C0 *arg0, Sub801C7910 *arg1, Sub801C7910 *arg2, Sub801C7910 *arg3, s32 arg4, s32 arg5);
-void func_8008915C(Obj801C52C0 *arg0, Sub801C7910 *arg1, Sub801C7910 *arg2, Sub801C7910 *arg3, s32 arg4, s32 arg5, s32 arg6, Sub801C7910 *arg7);
+void func_80086448(Obj801C6554 *arg0, Sub801C7910 *arg1, Sub801C7910 *arg2, Sub801C7910 *arg3, Sub801C7910 *arg4, s32 arg5, s32 arg6, s32 arg7);
+void func_8008840C(Obj801C6554 *arg0, Sub801C7910 *arg1, Sub801C7910 *arg2, Sub801C7910 *arg3, s32 arg4, s32 arg5);
+void func_8008915C(Obj801C6554 *arg0, Sub801C7910 *arg1, Sub801C7910 *arg2, Sub801C7910 *arg3, s32 arg4, s32 arg5, s32 arg6, Sub801C7910 *arg7);
 Sub8006D4BC *func_8006D4BC(s32 arg0);
 void func_80014728(s32 arg0, Sub801C7910 *arg1);
 s16 func_8006E6B4(s16 arg0, Sub801C7910 *arg1);

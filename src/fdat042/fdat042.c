@@ -498,7 +498,7 @@ INCLUDE_ASM("asm/USA/fdat042/nonmatchings/fdat042", func_801C9918);
 
 INCLUDE_ASM("asm/USA/fdat042/nonmatchings/fdat042", func_801C9E78);
 
-void func_801CA104(Obj801C52C0 *arg0, Sub801C7DA8 *arg1) {
+void func_801CA104(Obj801C6554 *arg0, Sub801C7DA8 *arg1) {
     Seg801C7DA8 seg;
     Sub801C7910 rot;
     Tbl801C7DA8 *tbl;
@@ -508,7 +508,7 @@ void func_801CA104(Obj801C52C0 *arg0, Sub801C7DA8 *arg1) {
     Part801C7DA8 *part;
     Slot801C7DA8 *slot;
     Elem801C7DA8 *elem;
-    Obj801C52C0 *target;
+    Obj801C6554 *target;
     s32 ok;
     s32 scale;
     s32 time;
@@ -1322,7 +1322,7 @@ act:
     }
 }
 
-void func_801CCEA8(Obj801C52C0 *arg0) {
+void func_801CCEA8(Obj801C6554 *arg0) {
     arg0->unk50 = func_801CBB78;
     arg0->unk54 = func_801C9918;
     arg0->unk58 = func_801CB018;
