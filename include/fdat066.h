@@ -131,13 +131,6 @@ typedef struct Obj801C6510 {
     u8 unk1000[1];
 } Obj801C6510;
 
-typedef struct Elem801C52C0 {
-    u8 _pad0[0x3A];
-    u8 unk3A;
-    u8 unk3B;
-    u8 _pad3C[0x508];
-} Elem801C52C0;
-
 typedef struct Obj801C52C0_fdat000 {
     u8 _pad0[0x8];
     Sub801C6510 unk8;
@@ -164,7 +157,7 @@ typedef struct Obj801C52C0_fdat000 {
     u8 _padD4[0x2C];
     u8 unk100;
     u8 _pad101[0x7];
-    Elem801C52C0 *unk108;
+    Sub801C52C0 *unk108;
     u8 _pad10C[0x18];
     s16 unk124;
     s16 unk126;
