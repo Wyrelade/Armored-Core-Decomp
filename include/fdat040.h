@@ -28,6 +28,10 @@ typedef struct Elem801C52F0 {
 typedef struct Sub801C6A24 {
     u8 _pad0[0xA];
     s16 unkA;
+    u8 _padC[0x10];
+    u16 unk1C;
+    u8 _pad1E[0x2];
+    u8 unk20;
 } Sub801C6A24;
 
 typedef struct Sub801C6AA0 {
@@ -319,15 +323,8 @@ typedef struct Sub801C4D98 {
     s16 unkA;
 } Sub801C4D98;
 
-typedef struct Sub801C4E00 {
-    u8 _pad0[0x1C];
-    u16 unk1C;
-    u8 _pad1E[0x2];
-    u8 unk20;
-} Sub801C4E00;
-
 typedef struct Obj801C4C94 {
-    Sub801C4E00 *unk0;
+    Sub801C6A24 *unk0;
     u8 _pad4[0x4];
     Sub801C6AA0 unk8;
     u8 _pad10[0x1C];
