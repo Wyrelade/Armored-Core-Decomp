@@ -305,7 +305,7 @@ void func_801C97A8(Obj801C52C0 *arg0, Sub801C97A8 *arg1) {
     s32 unused[2];
 
     tbl = &D_8008E658[arg1->unk2 & 0xF];
-    sub = arg0->unk108;
+    sub = arg0->unk108.p;
     ok = func_801C951C(arg0, arg1, 0, tbl->unk0);
     if (sub->unk0 != 0
         || (arg0->unk3C == 0x22 && arg0->unk64.unk0 == arg0->unk135 && func_8004EBF8(&arg0->unk64))) {
@@ -333,18 +333,18 @@ void func_801C97A8(Obj801C52C0 *arg0, Sub801C97A8 *arg1) {
             arg0->unk3E = arg1->unk10;
         }
         if (!(arg1->unk2 & 0x40)) {
-            hit = func_800745D0(arg0, &seg, arg1->unk5, arg1->unk6, 2, 0, 1);
+            hit = func_800745D0(arg0, &seg.unk0, arg1->unk5, arg1->unk6, 2, 0, 1);
         } else if (arg0->unk3E & 1) {
-            hit = func_800745D0(arg0, &seg, arg1->unk5, arg1->unk6, 2, 0, 1);
+            hit = func_800745D0(arg0, &seg.unk0, arg1->unk5, arg1->unk6, 2, 0, 1);
         } else {
-            hit = func_800745D0(arg0, &seg, arg1->unk7, arg1->unk8, 2, 0, 1);
+            hit = func_800745D0(arg0, &seg.unk0, arg1->unk7, arg1->unk8, 2, 0, 1);
         }
         if (hit != 0) {
             seg.unk8.unk0 -= seg.unk0.unk0;
             seg.unk8.unk2 -= seg.unk0.unk2;
             seg.unk8.unk4 -= seg.unk0.unk4;
             VectorNormalSS(&seg.unk8, &seg.unk8);
-            scale = (arg0->unk108->unk24 * tbl->unk2) >> 8;
+            scale = (arg0->unk108.p->unk24 * tbl->unk2) >> 8;
             if (scale != 0) {
                 arg0->unkCC.unk0 -= (seg.unk8.unk0 * scale) >> 6;
                 arg0->unkCC.unk2 -= (seg.unk8.unk2 * scale) >> 6;
@@ -515,7 +515,7 @@ void func_801CB03C(Obj801C52C0 *arg0, s32 arg1) {
     s32 *flag;
     Sub801C4C94 pos;
 
-    info = arg0->unk108;
+    info = arg0->unk108.p;
     state = arg1;
     if (arg0->unk36 & 0x10) {
         state = arg0->unk3C;

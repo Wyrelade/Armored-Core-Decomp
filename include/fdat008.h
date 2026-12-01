@@ -125,10 +125,35 @@ typedef struct Sub801C5798 {
     u8 _pad1A[0x4E];
 } Sub801C5798;
 
+typedef struct Sub801C5D08 {
+    u8 _pad0[0x1C];
+    u16 unk1C;
+    u16 unk1E;
+    u8 unk20;
+    u8 unk21;
+    u8 _pad22[0x2];
+    u8 unk24;
+} Sub801C5D08;
+
+typedef struct Buf801C5D08 {
+    u8 _pad0[0x16];
+    u16 unk16;
+    u8 _pad18[0x18];
+} Buf801C5D08;
+
+/* 0x108: the per-kind area: a model entry for some actors, a toggle byte for others */
+typedef union Un801C52C0_108 {
+    Elem801C52C0 *p;
+    u8 b;
+} Un801C52C0_108;
+
 typedef struct Obj801C52C0 {
-    u8 _pad0[0x8];
+    Sub801C5D08 *unk0;
+    u8 _pad4[0x4];
     Sub801C4C94 unk8;
-    u8 _pad10[0x1A];
+    u8 _pad10[0x2];
+    s16 unk12;
+    u8 _pad14[0x16];
     u16 unk2A;
     s16 unk2C;
     s16 unk2E;
@@ -139,7 +164,7 @@ typedef struct Obj801C52C0 {
     u8 unk3D;
     u8 unk3E;
     u8 unk3F;
-    u8 _pad40[0x1];
+    u8 unk40;
     u8 unk41;
     u8 unk42;
     u8 _pad43[0x1];
@@ -154,10 +179,12 @@ typedef struct Obj801C52C0 {
     struct Mdl801C97A8 *unk60;
     Sub801C5798 unk64;
     Sub801C4C94 unkCC;
-    u8 _padD4[0x2C];
+    u8 _padD4[0x28];
+    u8 unkFC;
+    u8 _padFD[0x3];
     u8 unk100;
     u8 _pad101[0x7];
-    Elem801C52C0 *unk108;
+    Un801C52C0_108 unk108;
     u8 _pad10C[0x18];
     s16 unk124;
     s16 unk126;
@@ -439,7 +466,7 @@ extern s32 D_801CC4F0;
 s32 SquareRoot0(s32 arg0);
 s32 func_801C951C(Obj801C52C0 *arg0, Sub801C97A8 *arg1, s32 arg2, s32 arg3);
 s32 func_8004EBF8(Sub801C5798 *arg0);
-s32 func_800745D0(Obj801C52C0 *arg0, Seg801C97A8 *arg1, s32 arg2, s32 arg3, s32 arg4, s32 arg5, s32 arg6);
+s32 func_800745D0(Obj801C52C0 *arg0, Sub801C4C94 *arg1, s32 arg2, s32 arg3, s32 arg4, ...);
 void VectorNormalSS(Sub801C4C94 *arg0, Sub801C4C94 *arg1);
 void func_80085E98(Obj801C52C0 *arg0, Sub801C4C94 *arg1, Sub801C4C94 *arg2, Sub801C4C94 *arg3, s32 arg4, s32 arg5, s32 arg6, s32 *arg7, s32 arg8, s32 arg9, s32 arg10, s32 *arg11, s32 *arg12, s32 arg13, s32 arg14);
 void func_800889B4(Obj801C52C0 *arg0, Sub801C4C94 *arg1, Sub801C4C94 *arg2, Sub801C4C94 *arg3, s32 arg4, s32 arg5);
