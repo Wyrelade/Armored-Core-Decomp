@@ -502,7 +502,7 @@ void func_801CA104(Obj801C52C0 *arg0, Sub801C7DA8 *arg1) {
     Seg801C7DA8 seg;
     Sub801C7910 rot;
     Tbl801C7DA8 *tbl;
-    Elem801C52C0 *sub;
+    Elem801C659C *sub;
     Mdl801C7DA8 *mdl;
     Hdr801C7DA8 *hdr;
     Part801C7DA8 *part;
@@ -703,7 +703,7 @@ void func_801CB874(Obj801C52C0_fdat000 *arg0) {
 }
 
 void func_801CB914(Obj801C95A8 *arg0) {
-    Elem801C52C0 *elem;
+    Elem801C659C *elem;
 
     if (arg0->unk2E <= arg0->unk8.unk2 && arg0->unk2E >= arg0->unk8.unk2 - arg0->unk2A) {
         if (arg0->unk64.unk0 == 0x16) {
@@ -730,7 +730,7 @@ void func_801CB914(Obj801C95A8 *arg0) {
 INCLUDE_ASM("asm/USA/fdat042/nonmatchings/fdat042", func_801CBA50);
 
 void func_801CBB78(Obj801C95A8 *arg0, s32 arg1) {
-    Elem801C52C0 *info;
+    Elem801C659C *info;
     s32 state;
     s32 orig;
     s32 hit;
