@@ -7,7 +7,12 @@
 
 typedef struct Sub801C52C0 {
     u8 unk0;
-    u8 _pad1[0x23];
+    u8 unk1[0x8];
+    u8 unk9[0x4];
+    u8 unkD[0x9];
+    u16 unk16;
+    u8 _pad18[0xA];
+    u16 unk22;
     u16 unk24;
     u8 _pad26[0xA];
     u8 unk30;
@@ -116,26 +121,6 @@ typedef struct Obj801C5458 {
     u8 unk1000[1];
 } Obj801C5458;
 
-typedef struct Elem801C52C0 {
-    u8 unk0;
-    u8 unk1[0x8];
-    u8 unk9[0x4];
-    u8 unkD[0x9];
-    u16 unk16;
-    u8 _pad18[0xA];
-    u16 unk22;
-    u16 unk24;
-    u8 _pad26[0xA];
-    u8 unk30;
-    u8 unk31;
-    u8 unk32;
-    u8 unk33;
-    u8 _pad34[0x6];
-    u8 unk3A;
-    u8 unk3B;
-    u8 _pad3C[0x508];
-} Elem801C52C0;
-
 typedef struct Obj801C52C0_fdat000 {
     u8 _pad0[0x8];
     Sub801C52D0 unk8;
@@ -162,7 +147,7 @@ typedef struct Obj801C52C0_fdat000 {
     u8 _padD4[0x2C];
     u8 unk100;
     u8 _pad101[0x7];
-    Elem801C52C0 *unk108;
+    Sub801C52C0 *unk108;
     u8 _pad10C[0x18];
     s16 unk124;
     s16 unk126;
@@ -227,7 +212,7 @@ typedef struct Obj801C945C {
     Sub801C563C unk64;
     Sub801C52D0 unkCC;
     u8 _padD4[0x34];
-    Elem801C52C0 *unk108;
+    Sub801C52C0 *unk108;
     u8 _pad10C[0x29];
     u8 unk135;
     u8 _pad136[0x12];
