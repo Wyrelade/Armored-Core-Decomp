@@ -2261,6 +2261,18 @@ typedef struct Elem80054750 {
     s16 unkE[3];
 } Elem80054750;
 
+typedef struct Sub800736CC {
+    u8 _pad0[0x4];
+    void (*unk4)(struct Obj800736CC *, Sub8004DE88 *, Sub8004DE88 *, Sub8004DE88 *, s32);
+} Sub800736CC;
+
+typedef struct Obj800736CC {
+    u8 _pad0[0x14];
+    Sub800736CC *unk14;
+    u8 _pad18[0x4];
+    u16 unk1C;
+} Obj800736CC;
+
 /* @externs */
 void func_80075FC0(Obj8007618C *arg0);
 s32 func_8004F080(Sub8007618C *arg0, Sub8004DE88 *arg1);
@@ -2782,5 +2794,7 @@ u16 *func_80053A54(u16 *arg0, Elem8005460C *arg1, s32 arg2, s32 arg3, s32 arg4);
 void func_80053FAC(u16 *arg0, Elem8005460C *arg1, s32 arg2, s32 arg3);
 void RotMatrix(s16 *arg0, s16 (*arg1)[3]);
 void func_8005460C(Elem8005460C *arg0, s32 arg1);
+extern Sub8004DE88 D_8008E520;
+extern u16 D_8008E522;
 
 #endif /* FDAT202_H */
