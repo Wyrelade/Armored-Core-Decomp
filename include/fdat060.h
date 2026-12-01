@@ -4,7 +4,6 @@
 #include "common.h"
 
 /* @types */
-
 typedef struct Sub8004DE88 {
     s16 unk0;
     s16 unk2;
@@ -307,6 +306,12 @@ typedef struct Obj801C95B8 {
     s32 unk15C;
 } Obj801C95B8;
 
+typedef struct Buf801C5D08 {
+    u8 _pad0[0x16];
+    u16 unk16;
+    u8 _pad18[0x18];
+} Buf801C5D08;
+
 /* @externs */
 void func_801C5538(Obj801C4EB8 *arg0);
 void func_801C640C(Obj801C4F4C *arg0);
@@ -397,5 +402,10 @@ void func_8007790C(Obj801C95B8 *arg0, s32 arg1, s32 arg2, s32 arg3, Sub8004DE88 
 void func_801C6D74(struct Obj801C4F4C *arg0, Sub801C5634 *arg1);
 void func_801C6ED8(Obj801C4F4C *arg0, s32 arg1);
 s32 func_801CAE34(Obj801C95B8 *arg0);
+extern u8 D_801CC2F8[][0x20];
+extern u8 D_801CC378[];
+extern u8 D_801CC39C[];
+s32 func_80073C2C(Obj801C4F4C *arg0, Sub8004DE88 *arg1, s16 arg2, s32 arg3, s32 arg4, s32 arg5, s32 arg6, s32 arg7, s32 arg8, s32 arg9, s32 arg10, Buf801C5D08 *arg11);
+s32 func_801C5C00(Obj801C4F4C *arg0, u8 *arg1);
 
 #endif /* FDAT060_H */
