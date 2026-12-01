@@ -129,7 +129,6 @@ typedef struct Buf801C5D08 {
     u8 _pad18[0x18];
 } Buf801C5D08;
 
-/* 0x108: the per-kind area: a model entry for some actors, a toggle byte for others */
 typedef union Un801C52C0_108 {
     Elem801C52C0 *p;
     u8 b;

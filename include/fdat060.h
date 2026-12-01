@@ -73,7 +73,6 @@ typedef struct Sub801C67E8 {
     u8 unk24;
 } Sub801C67E8;
 
-/* 0x108: the per-kind area: a model entry for some actors, a toggle byte for others */
 typedef union Un801C4F4C_108 {
     Elem801C6814 *p;
     u8 b;
