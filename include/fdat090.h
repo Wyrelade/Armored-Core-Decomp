@@ -132,10 +132,6 @@ typedef struct Elem801C5384 {
     u8 unk3B;
 } Elem801C5384;
 
-typedef struct Sub801C5384 {
-    u8 _pad0[0x68];
-} Sub801C5384;
-
 typedef struct Obj801C5384 {
     u8 _pad0[0x8];
     Sub801C55B4 unk8;
@@ -154,7 +150,7 @@ typedef struct Obj801C5384 {
     void (*unk58)();
     void (*unk5C)();
     u8 _pad60[0x4];
-    Sub801C5384 unk64;
+    Sub801C5798 unk64;
     Sub801C55B4 unkCC;
     u8 _padD4[0x34];
     Elem801C5384 *unk108;
