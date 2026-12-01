@@ -6,7 +6,9 @@
 /* @types */
 
 typedef struct Elem801C4E64 {
-    u8 _pad0[0x1C];
+    u8 _pad0[0xA];
+    s16 unkA;
+    u8 _padC[0x10];
     u16 unk1C;
     u8 _pad1E[0x2];
     u8 unk20;
@@ -211,11 +213,6 @@ typedef struct Sub801C5634 {
     u16 unk38;
 } Sub801C5634;
 
-typedef struct Sub801C73EC {
-    u8 _pad0[0xA];
-    s16 unkA;
-} Sub801C73EC;
-
 typedef struct Sub801C6060 {
     void (*unk0)();
     void (*unk4)();
@@ -241,7 +238,7 @@ typedef struct Sub801C53A0 {
 } Sub801C53A0;
 
 typedef struct Obj801C53A0 {
-    Sub801C73EC *unk0;
+    Elem801C4E64 *unk0;
     u8 _pad4[0xC];
     Sub801C50B0 unk10;
     u8 _pad18[0x14];
