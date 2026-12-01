@@ -4,7 +4,6 @@
 #include "common.h"
 
 /* @types */
-
 typedef struct Sub801C4C94 {
     s16 unk0;
     s16 unk2;
@@ -496,5 +495,13 @@ void func_8007A02C(Obj801C52C0 *arg0);
 void func_801C7034(Obj801C52C0 *arg0, Sub801C5634 *arg1);
 void func_801C7198(Obj801C4C94 *arg0, s32 arg1);
 s32 func_801CAFB8(Obj801C52C0 *arg0);
+extern u8 D_801CC410[][0x20];
+extern u8 D_801CC490[];
+extern u8 D_801CC4B4[];
+s32 func_800754D0(Obj801C52C0 *arg0, u8 *arg1);
+void func_80078E1C(Obj801C52C0 *arg0);
+s32 func_80073C2C(Obj801C52C0 *arg0, Sub801C4C94 *arg1, s16 arg2, s32 arg3, s32 arg4, s32 arg5, s32 arg6, s32 arg7, s32 arg8, s32 arg9, s32 arg10, Buf801C5D08 *arg11);
+void func_80077B78(Obj801C52C0 *arg0, s32 arg1, u16 arg2, u8 arg3, u8 *arg4, s32 arg5, s32 arg6, s32 arg7, ...);
+s32 func_801C5BF0(Obj801C52C0 *arg0, u8 *arg1);
 
 #endif /* FDAT008_H */
