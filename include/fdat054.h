@@ -33,7 +33,8 @@ typedef struct Sub801C5464 {
 typedef struct Sub801C57C4 {
     u8 unk0;
     u8 unk1;
-    u8 _pad2[0x8];
+    u8 unk2;
+    u8 _pad3[0x7];
     s16 unkA;
     u8 _padC[0x2];
     s16 unkE;
@@ -221,13 +222,6 @@ typedef struct Part801C7DA8 {
     Slot801C7DA8 unk14[1];
 } Part801C7DA8;
 
-typedef struct Sub801C4D98 {
-    u8 _pad0[0x2];
-    u8 unk2;
-    u8 _pad3[0x7];
-    s16 unkA;
-} Sub801C4D98;
-
 typedef struct Sub801C4E00 {
     u8 _pad0[0x1C];
     u16 unk1C;
@@ -252,8 +246,7 @@ typedef struct Obj801C4C94 {
     void (*unk58)();
     void (*unk5C)();
     u8 _pad60[0x4];
-    Sub801C4D98 unk64;
-    u8 _pad70[0x5C];
+    Sub801C57C4 unk64;
     Sub801C55E0 unkCC;
     u8 _padD4[0x88];
     s32 unk15C;
