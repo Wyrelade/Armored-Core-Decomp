@@ -380,7 +380,7 @@ void func_801C9508(Obj801C52C0 *arg0) {
 }
 
 void func_801C95A8(Obj801C95A8 *arg0) {
-    Elem801C52C0 *elem;
+    Sub801C52C0 *elem;
 
     if (arg0->unk2E <= arg0->unk8.unk2 && arg0->unk2E >= arg0->unk8.unk2 - arg0->unk2A) {
         if (arg0->unk64.unk0 == 0x16) {
@@ -407,7 +407,7 @@ void func_801C95A8(Obj801C95A8 *arg0) {
 INCLUDE_ASM("asm/USA/fdat026/nonmatchings/fdat026", func_801C96E4);
 
 void func_801C980C(Obj801C95A8 *arg0, s32 arg1) {
-    Elem801C52C0 *info;
+    Sub801C52C0 *info;
     s32 state;
     s32 orig;
     s32 hit;
