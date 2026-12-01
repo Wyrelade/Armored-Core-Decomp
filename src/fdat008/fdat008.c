@@ -48,7 +48,7 @@ INCLUDE_ASM("asm/USA/fdat008/nonmatchings/fdat008", func_801C5BF0);
 void func_801C5D18(Obj801C52C0 *arg0) {
     Buf801C5D08 buf;
     Sub801C4C94 vec;
-    Sub801C5D08 *sub;
+    Sub801C4E00 *sub;
     u8 *tbl;
     u8 kind;
     s32 flags;
