@@ -192,7 +192,7 @@ void func_801C7DD4(Obj801C52C0 *arg0, Sub801C7DA8 *arg1) {
     Seg801C7DA8 seg;
     Sub801C55E0 rot;
     Tbl801C7DA8 *tbl;
-    Elem801C52C0 *sub;
+    Sub801C52A0 *sub;
     Mdl801C7DA8 *mdl;
     Hdr801C7DA8 *hdr;
     Part801C7DA8 *part;
@@ -413,7 +413,7 @@ s32 func_801C95E4(Obj801C52C0 *arg0) {
 }
 
 void func_801C9668(View801C9668 *arg0, s32 arg1) {
-    Elem801C52C0 *info;
+    Sub801C52A0 *info;
     s32 state;
     s32 v;
     s32 hit;
