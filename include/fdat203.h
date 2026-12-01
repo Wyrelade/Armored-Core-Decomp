@@ -186,7 +186,8 @@ typedef struct Obj800781F0 {
     s32 unk8;
     s32 unkC;
     u16 unk10;
-    u8 _pad12[0x8];
+    u16 unk12;
+    u8 _pad14[0x6];
     u8 unk1A;
     u8 _pad1B[0x5];
     u16 unk20;
@@ -201,7 +202,9 @@ typedef struct Obj800781F0 {
     u8 _pad50[0x30];
     Obj8008196C *unk80;
     Elem8007A590 unk84[8];
-    u8 _pad204[0x10];
+    u8 _pad204[0xC];
+    u16 unk210;
+    u8 _pad212[0x2];
     u16 unk214;
     u16 unk216;
     u8 _pad218[0x4];
