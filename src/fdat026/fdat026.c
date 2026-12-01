@@ -67,12 +67,12 @@ void func_801C55A4(Obj8007618C *arg0) {
     func_8004CC30(arg0->unk108->unk3B, D_801A5DC0->unk1000, &arg0->unk8, 100, 0x1F40, 0x2710, -0x30);
 }
 
-void func_801C5624(Obj801C52C0 *arg0, Sub801C5634 *arg1) {
+void func_801C5624(Obj8007618C *arg0, Sub801C5634 *arg1) {
     arg0->unk148 &= 0xFFF0;
     arg0->unk15C &= ~arg1->unk38;
 }
 
-void func_801C564C(Obj801C52C0 *arg0, Sub801C5634 *arg1) {
+void func_801C564C(Obj8007618C *arg0, Sub801C5634 *arg1) {
     u16 mask;
 
     arg0->unk148 |= 0xF;
@@ -90,31 +90,31 @@ void func_801C564C(Obj801C52C0 *arg0, Sub801C5634 *arg1) {
     }
 }
 
-void func_801C56B8(Obj801C52C0 *arg0, Sub801C5634 *arg1) {
+void func_801C56B8(Obj8007618C *arg0, Sub801C5634 *arg1) {
     arg0->unk15C ^= 1 << arg1->unk2D;
 }
 
-void func_801C56D4(Obj801C52C0 *arg0, Sub801C5634 *arg1) {
+void func_801C56D4(Obj8007618C *arg0, Sub801C5634 *arg1) {
     arg0->unk15C &= ~(1 << arg1->unk2D);
 }
 
-void func_801C56F4(Obj801C52C0 *arg0, Sub801C5634 *arg1) {
+void func_801C56F4(Obj8007618C *arg0, Sub801C5634 *arg1) {
     arg0->unk15C |= 1 << arg1->unk6;
 }
 
-void func_801C5710(Obj801C52C0 *arg0, Sub801C5634 *arg1) {
+void func_801C5710(Obj8007618C *arg0, Sub801C5634 *arg1) {
     arg0->unk15C ^= 1 << arg1->unk6;
 }
 
-void func_801C572C(Obj801C52C0 *arg0, Sub801C5634 *arg1) {
+void func_801C572C(Obj8007618C *arg0, Sub801C5634 *arg1) {
     arg0->unk15C &= ~(1 << arg1->unk6);
 }
 
-void func_801C574C(Obj801C52C0 *arg0, Sub801C5634 *arg1) {
+void func_801C574C(Obj8007618C *arg0, Sub801C5634 *arg1) {
     arg0->unk15C ^= 1 << arg1->unk9;
 }
 
-void func_801C5768(Obj801C52C0 *arg0, Sub801C5634 *arg1) {
+void func_801C5768(Obj8007618C *arg0, Sub801C5634 *arg1) {
     arg0->unk15C &= ~(1 << arg1->unk9);
 }
 
@@ -157,7 +157,7 @@ INCLUDE_ASM("asm/USA/fdat026/nonmatchings/fdat026", func_801C6D00);
 
 INCLUDE_ASM("asm/USA/fdat026/nonmatchings/fdat026", func_801C6EC8);
 
-void func_801C7254(Obj801C52C0 *arg0, s32 arg1) {
+void func_801C7254(Obj8007618C *arg0, s32 arg1) {
     if (arg0->unk126 == -1) {
         func_800759A4(arg0, arg1, &D_80039C78);
         return;
@@ -352,7 +352,7 @@ INCLUDE_ASM("asm/USA/fdat026/nonmatchings/fdat026", func_801C8CAC);
 
 INCLUDE_ASM("asm/USA/fdat026/nonmatchings/fdat026", func_801C91BC);
 
-void func_801C9508(Obj801C52C0 *arg0) {
+void func_801C9508(Obj8007618C *arg0) {
     s16 val;
 
     arg0->unk42 = 0;
