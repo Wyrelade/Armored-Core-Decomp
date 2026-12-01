@@ -253,7 +253,7 @@ typedef struct Obj801C52C0_fdat000 {
     u8 unk3D;
     u8 _pad3E[0x3];
     u8 unk41;
-    u8 unk42;
+    s8 unk42;
     u8 _pad43;
     s16 unk44;
     u8 _pad46[0xA];
