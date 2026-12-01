@@ -34,7 +34,7 @@ typedef struct Obj801C4C94 {
     u8 _pad4[0x4];
     Sub801C4C94 unk8;
     u8 _pad10[0x26];
-    s16 unk36;
+    u16 unk36;
     u8 _pad38[0x4];
     u8 unk3C;
     u8 unk3D;
