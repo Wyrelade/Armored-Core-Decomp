@@ -104,20 +104,6 @@ typedef struct Elem801C52C0 {
     u8 _pad3C[0x508];
 } Elem801C52C0;
 
-typedef struct Sub801C52C0 {
-    u8 unk0;
-    u8 unk1;
-    u8 _pad2[0x4];
-    s16 unk6;
-    s16 unk8;
-    s16 unkA;
-    s16 unkC;
-    s16 unkE;
-    u8 _pad10[0x8];
-    s16 unk18;
-    u8 _pad1A[0x4E];
-} Sub801C52C0;
-
 typedef struct Sub801C5680 {
     u16 unk0;
     u8 _pad2[0x5];
@@ -146,7 +132,7 @@ typedef struct Obj801C52C0 {
     void (*unk58)();
     void (*unk5C)();
     struct Mdl801C7DA8 *unk60;
-    Sub801C52C0 unk64;
+    Sub801C6E3C unk64;
     Sub801C7910 unkCC;
     u8 _padD4[0x2C];
     u8 unk100;
