@@ -36,6 +36,7 @@ import hashlib
 import os
 import platform
 import re
+import shutil
 import subprocess
 import sys
 
@@ -118,6 +119,7 @@ def tool(name):
         exe = os.path.join(d, "mips-linux-gnu-%s" % name)
     if not os.path.exists(exe):
         exe = "mips-linux-gnu-%s" % name
+        exe = shutil.which(exe) or exe
     return exe
 
 
@@ -136,7 +138,7 @@ def cc1_bin():
         return env
     if platform.system() == "Windows":
         return os.path.join(ROOT, "tools", "windows", "gcc-psyq4.0-win", "CC1PSX.EXE")
-    return os.path.join(ROOT, "tools", "linux", "gcc-2.7.2-cdk", "cc1")
+    return os.path.join(ROOT, "tools", "linux", "gcc-2.7.2-psx", "cc1")
 
 
 def maspsx_py():
@@ -235,7 +237,10 @@ def retail_jtbl_pads(unit, func):
     `.word 0x00000000` (the 8-alignment pad the retail object put after it). None when the
     function's asm is not available."""
     import glob
-    paths = glob.glob(os.path.join(ROOT, "asm/USA", unit, "nonmatchings", "*", func + ".s"))
+    paths = (
+        glob.glob(os.path.join(ROOT, "asm/USA", unit, "nonmatchings", "*", func + ".s"))
+        or glob.glob(os.path.join(ROOT, "asm/USA", unit, "matchings", "*", func + ".s"))
+    )
     if not paths:
         return None
     def scan(path, only=None):
@@ -258,8 +263,12 @@ def retail_jtbl_pads(unit, func):
         # tables in one such file): the ones this function's code references, in address order
         text = open(paths[0], encoding="latin1").read()
         refs = set(re.findall(r"%(?:hi|lo)\((jtbl_[0-9A-F]{8})\)", text))
-        for p in glob.glob(os.path.join(ROOT, "asm/USA", unit, "nonmatchings", "*", "jtbl_*.s")):
-            own.update(scan(p, refs))
+        for sub in ("nonmatchings", "matchings"):
+            for p in glob.glob(os.path.join(ROOT, "asm/USA", unit, sub, "*", "jtbl_*.s")):
+                own.update(scan(p, refs))
+        if not refs.issubset(own):
+            for p in glob.glob(os.path.join(ROOT, "asm/USA", unit, "data", "*.rodata.s")):
+                own.update(scan(p, refs - set(own)))
     return [own[k] for k in sorted(own)]
 
 
